@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-03T07:33:50Z",
+ "generated_at": "2026-12-04T08:01:24Z",
  "season": 0,
  "trackers": {
   "trump_approval_avg": {
    "label": "Trump approval, adjusted average",
    "unit": "% approve",
-   "value": 37.7,
+   "value": 37.8,
    "asof": "2026-11-30",
-   "delta_30d": -1.1,
-   "n_polls_window": 29,
+   "delta_30d": -1.0,
+   "n_polls_window": 30,
    "source": "Silver Bulletin poll database, house-effect adjusted here, 21-day window"
   },
   "yougov_approval": {
@@ -84634,7 +84634,7 @@
    },
    {
     "date": "2025-06-16",
-    "value": 46.77
+    "value": 46.76
    },
    {
     "date": "2025-06-23",
@@ -84674,7 +84674,7 @@
    },
    {
     "date": "2025-08-25",
-    "value": 45.15
+    "value": 45.14
    },
    {
     "date": "2025-09-01",
@@ -84718,7 +84718,7 @@
    },
    {
     "date": "2025-11-10",
-    "value": 42.53
+    "value": 42.52
    },
    {
     "date": "2025-11-17",
@@ -84734,7 +84734,7 @@
    },
    {
     "date": "2025-12-08",
-    "value": 43.12
+    "value": 43.11
    },
    {
     "date": "2025-12-15",
@@ -84782,7 +84782,7 @@
    },
    {
     "date": "2026-03-02",
-    "value": 43.03
+    "value": 43.02
    },
    {
     "date": "2026-03-09",
@@ -84798,7 +84798,7 @@
    },
    {
     "date": "2026-03-30",
-    "value": 40.78
+    "value": 40.77
    },
    {
     "date": "2026-04-06",
@@ -84818,7 +84818,7 @@
    },
    {
     "date": "2026-05-04",
-    "value": 39.96
+    "value": 39.95
    },
    {
     "date": "2026-05-11",
@@ -84826,7 +84826,7 @@
    },
    {
     "date": "2026-05-18",
-    "value": 39.33
+    "value": 39.34
    },
    {
     "date": "2026-05-25",
@@ -84838,11 +84838,11 @@
    },
    {
     "date": "2026-06-08",
-    "value": 39.49
+    "value": 39.5
    },
    {
     "date": "2026-06-15",
-    "value": 39.79
+    "value": 39.8
    },
    {
     "date": "2026-06-22",
@@ -84854,7 +84854,7 @@
    },
    {
     "date": "2026-07-06",
-    "value": 40.38
+    "value": 40.37
    },
    {
     "date": "2026-07-13",
@@ -84862,7 +84862,7 @@
    },
    {
     "date": "2026-07-20",
-    "value": 40.36
+    "value": 40.35
    },
    {
     "date": "2026-07-27",
@@ -84882,7 +84882,7 @@
    },
    {
     "date": "2026-08-24",
-    "value": 39.57
+    "value": 39.56
    },
    {
     "date": "2026-08-31",
@@ -84894,7 +84894,7 @@
    },
    {
     "date": "2026-09-14",
-    "value": 39.56
+    "value": 39.55
    },
    {
     "date": "2026-09-21",
@@ -84902,11 +84902,11 @@
    },
    {
     "date": "2026-09-28",
-    "value": 38.63
+    "value": 38.62
    },
    {
     "date": "2026-10-05",
-    "value": 38.4
+    "value": 38.39
    },
    {
     "date": "2026-10-12",
@@ -84914,11 +84914,11 @@
    },
    {
     "date": "2026-10-19",
-    "value": 38.77
+    "value": 38.76
    },
    {
     "date": "2026-10-26",
-    "value": 38.56
+    "value": 38.55
    },
    {
     "date": "2026-11-02",
@@ -84926,11 +84926,11 @@
    },
    {
     "date": "2026-11-09",
-    "value": 38.41
+    "value": 38.38
    },
    {
     "date": "2026-11-16",
-    "value": 37.67
+    "value": 37.66
    },
    {
     "date": "2026-11-23",
@@ -84938,7 +84938,7 @@
    },
    {
     "date": "2026-11-30",
-    "value": 37.7
+    "value": 37.79
    }
   ],
   "umich_sentiment": [
@@ -91883,29 +91883,29 @@
   "sb_approval": {
    "source": "sb_approval",
    "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vS-FKWVTTFtJT6u56e0bqdfoMcXvDO1DUChsJ3jQAMB2lZk2SMqVfmg7dGjclTYkYWz-Pm5lfcLPjp4/pub?output=csv",
-   "fetched_at": "2026-12-03T07:33:51Z",
-   "sha256": "445516f15b5a27ea9f5e5295f81673676851ba4aa3e9e811011194a61541d385",
-   "bytes": 1827166,
-   "file": "sources/sb_approval/2026-12-03.csv",
+   "fetched_at": "2026-12-04T08:01:24Z",
+   "sha256": "2d25a8b4ea6824ce0ced5daee95b0cd1c101d8005df9b356260b28cd820cfe4f",
+   "bytes": 1828244,
+   "file": "sources/sb_approval/2026-12-04.csv",
    "note": "Silver Bulletin poll database, published as a Google Sheet"
   },
   "umich": {
    "source": "umich",
    "url": "http://www.sca.isr.umich.edu/files/tbmics.csv",
-   "fetched_at": "2026-12-03T07:33:52Z",
+   "fetched_at": "2026-12-04T08:01:25Z",
    "sha256": "57847136a2cda4acf4bcbdc67418d1a83c8281da1bc6efeb1c37975c8c7868bc",
    "bytes": 14438,
-   "file": "sources/umich/2026-12-03.json",
+   "file": "sources/umich/2026-12-04.json",
    "note": "Surveys of Consumers, University of Michigan (sca.isr.umich.edu): tbmics.csv for finals and tbcics.csv for the current preliminary, newest reading 2026-11-01; hash-covered canonical raw composite of http://www.sca.isr.umich.edu/files/tbmics.csv and http://www.sca.isr.umich.edu/files/tbcics.csv"
   },
   "aaii": {
    "source": "aaii",
    "url": "https://www.aaii.com/sentimentsurvey/sent_results",
-   "fetched_at": "2026-12-03T07:33:53Z",
-   "sha256": "23d7df5b3eb20ce9d6650f840dbe650d29f3d91c6c6dec21ab171b1bb7cd9f43",
+   "fetched_at": "2026-12-04T08:01:26Z",
+   "sha256": "b898daa537045fc5ac4c1391f61bae7e28bef7b388561540529e0709ea7069fa",
    "bytes": 46280,
-   "file": "sources/aaii/2026-12-03.html",
-   "note": "AAII sentiment survey results page, a ~22-week rolling window parsed against the response's own date 2026-12-03; the full 1987-present .xls is OLE2 and unreadable without a dependency"
+   "file": "sources/aaii/2026-12-04.html",
+   "note": "AAII sentiment survey results page, a ~22-week rolling window parsed against the response's own date 2026-12-04; the full 1987-present .xls is OLE2 and unreadable without a dependency"
   },
   "repo": "https://github.com/Social-Atoms/social-sim-arena"
  },
@@ -97318,13 +97318,13 @@
    "budget_fetch_days": 3,
    "budget_change_days": 12,
    "url": "https://www.aaii.com/sentimentsurvey/sent_results",
-   "file": "sources/aaii/2026-12-03.html"
+   "file": "sources/aaii/2026-12-04.html"
   },
   {
    "source": "civiqs",
    "state": "failing",
-   "fetched_days": 3.3,
-   "changed_days": 8.3,
+   "fetched_days": 4.3,
+   "changed_days": 9.3,
    "budget_fetch_days": 2,
    "budget_change_days": 4,
    "url": null,
@@ -97333,176 +97333,176 @@
    "tracker_health": [
     {
      "key": "approve_president_trump_2025",
-     "fetched_days": 3.3,
-     "changed_days": 5.3,
+     "fetched_days": 4.3,
+     "changed_days": 6.3,
      "change_budget_days": 4,
      "newest_snapshot": "2026-11-30",
      "newest_reading": "2026-11-28"
     },
     {
      "key": "approve_president_trump_2025.age-18-34",
-     "fetched_days": 3.3,
-     "changed_days": 5.3,
+     "fetched_days": 4.3,
+     "changed_days": 6.3,
      "change_budget_days": 4,
      "newest_snapshot": "2026-11-30",
      "newest_reading": "2026-11-28"
     },
     {
      "key": "approve_president_trump_2025.age-35-49",
-     "fetched_days": 3.3,
-     "changed_days": 5.3,
+     "fetched_days": 4.3,
+     "changed_days": 6.3,
      "change_budget_days": 4,
      "newest_snapshot": "2026-11-30",
      "newest_reading": "2026-11-28"
     },
     {
      "key": "approve_president_trump_2025.age-50-64",
-     "fetched_days": 3.3,
-     "changed_days": 5.3,
+     "fetched_days": 4.3,
+     "changed_days": 6.3,
      "change_budget_days": 4,
      "newest_snapshot": "2026-11-30",
      "newest_reading": "2026-11-28"
     },
     {
      "key": "approve_president_trump_2025.age-65_",
-     "fetched_days": 3.3,
-     "changed_days": 5.3,
+     "fetched_days": 4.3,
+     "changed_days": 6.3,
      "change_budget_days": 4,
      "newest_snapshot": "2026-11-30",
      "newest_reading": "2026-11-28"
     },
     {
      "key": "approve_president_trump_2025.education-College_Graduate",
-     "fetched_days": 3.3,
-     "changed_days": 5.3,
+     "fetched_days": 4.3,
+     "changed_days": 6.3,
      "change_budget_days": 4,
      "newest_snapshot": "2026-11-30",
      "newest_reading": "2026-11-28"
     },
     {
      "key": "approve_president_trump_2025.education-Non-College_Graduate",
-     "fetched_days": 3.3,
-     "changed_days": 5.3,
+     "fetched_days": 4.3,
+     "changed_days": 6.3,
      "change_budget_days": 4,
      "newest_snapshot": "2026-11-30",
      "newest_reading": "2026-11-28"
     },
     {
      "key": "approve_president_trump_2025.education-Postgraduate",
-     "fetched_days": 3.3,
-     "changed_days": 5.3,
+     "fetched_days": 4.3,
+     "changed_days": 6.3,
      "change_budget_days": 4,
      "newest_snapshot": "2026-11-30",
      "newest_reading": "2026-11-28"
     },
     {
      "key": "approve_president_trump_2025.gender-Female",
-     "fetched_days": 3.3,
-     "changed_days": 5.3,
+     "fetched_days": 4.3,
+     "changed_days": 6.3,
      "change_budget_days": 4,
      "newest_snapshot": "2026-11-30",
      "newest_reading": "2026-11-28"
     },
     {
      "key": "approve_president_trump_2025.gender-Male",
-     "fetched_days": 3.3,
-     "changed_days": 5.3,
+     "fetched_days": 4.3,
+     "changed_days": 6.3,
      "change_budget_days": 4,
      "newest_snapshot": "2026-11-30",
      "newest_reading": "2026-11-28"
     },
     {
      "key": "approve_president_trump_2025.party-Democrat",
-     "fetched_days": 3.3,
-     "changed_days": 5.3,
+     "fetched_days": 4.3,
+     "changed_days": 6.3,
      "change_budget_days": 4,
      "newest_snapshot": "2026-11-30",
      "newest_reading": "2026-11-28"
     },
     {
      "key": "approve_president_trump_2025.party-Independent",
-     "fetched_days": 3.3,
-     "changed_days": 5.3,
+     "fetched_days": 4.3,
+     "changed_days": 6.3,
      "change_budget_days": 4,
      "newest_snapshot": "2026-11-30",
      "newest_reading": "2026-11-28"
     },
     {
      "key": "approve_president_trump_2025.party-Republican",
-     "fetched_days": 3.3,
-     "changed_days": 5.3,
+     "fetched_days": 4.3,
+     "changed_days": 6.3,
      "change_budget_days": 4,
      "newest_snapshot": "2026-11-30",
      "newest_reading": "2026-11-28"
     },
     {
      "key": "approve_president_trump_2025.race-Black_or_African-American",
-     "fetched_days": 3.3,
-     "changed_days": 5.3,
+     "fetched_days": 4.3,
+     "changed_days": 6.3,
      "change_budget_days": 4,
      "newest_snapshot": "2026-11-30",
      "newest_reading": "2026-11-28"
     },
     {
      "key": "approve_president_trump_2025.race-Hispanic_Latino",
-     "fetched_days": 3.3,
-     "changed_days": 5.3,
+     "fetched_days": 4.3,
+     "changed_days": 6.3,
      "change_budget_days": 4,
      "newest_snapshot": "2026-11-30",
      "newest_reading": "2026-11-28"
     },
     {
      "key": "approve_president_trump_2025.race-Other",
-     "fetched_days": 3.3,
-     "changed_days": 5.3,
+     "fetched_days": 4.3,
+     "changed_days": 6.3,
      "change_budget_days": 4,
      "newest_snapshot": "2026-11-30",
      "newest_reading": "2026-11-28"
     },
     {
      "key": "approve_president_trump_2025.race-White",
-     "fetched_days": 3.3,
-     "changed_days": 5.3,
+     "fetched_days": 4.3,
+     "changed_days": 6.3,
      "change_budget_days": 4,
      "newest_snapshot": "2026-11-30",
      "newest_reading": "2026-11-28"
     },
     {
      "key": "describe_feeling_us",
-     "fetched_days": 3.3,
-     "changed_days": 7.3,
+     "fetched_days": 4.3,
+     "changed_days": 8.3,
      "change_budget_days": 10,
      "newest_snapshot": "2026-11-30",
      "newest_reading": "2026-11-26"
     },
     {
      "key": "economy_family_retro",
-     "fetched_days": 3.3,
-     "changed_days": 8.3,
+     "fetched_days": 4.3,
+     "changed_days": 9.3,
      "change_budget_days": 4,
      "newest_snapshot": "2026-11-30",
      "newest_reading": "2026-11-25"
     },
     {
      "key": "economy_us_direction",
-     "fetched_days": 3.3,
-     "changed_days": 5.3,
+     "fetched_days": 4.3,
+     "changed_days": 6.3,
      "change_budget_days": 4,
      "newest_snapshot": "2026-11-30",
      "newest_reading": "2026-11-28"
     },
     {
      "key": "economy_us_now",
-     "fetched_days": 3.3,
-     "changed_days": 5.3,
+     "fetched_days": 4.3,
+     "changed_days": 6.3,
      "change_budget_days": 4,
      "newest_snapshot": "2026-11-30",
      "newest_reading": "2026-11-28"
     },
     {
      "key": "inflation_impact",
-     "fetched_days": 3.3,
-     "changed_days": 7.3,
+     "fetched_days": 4.3,
+     "changed_days": 8.3,
      "change_budget_days": 4,
      "newest_snapshot": "2026-11-30",
      "newest_reading": "2026-11-26"
@@ -97562,18 +97562,18 @@
   {
    "source": "sb_approval",
    "state": "ok",
-   "fetched_days": -0.0,
+   "fetched_days": 0.0,
    "changed_days": 0.0,
    "budget_fetch_days": 2,
    "budget_change_days": 7,
    "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vS-FKWVTTFtJT6u56e0bqdfoMcXvDO1DUChsJ3jQAMB2lZk2SMqVfmg7dGjclTYkYWz-Pm5lfcLPjp4/pub?output=csv",
-   "file": "sources/sb_approval/2026-12-03.csv"
+   "file": "sources/sb_approval/2026-12-04.csv"
   },
   {
    "source": "sb_generic",
    "state": "failing",
-   "fetched_days": 9.3,
-   "changed_days": 29.3,
+   "fetched_days": 10.3,
+   "changed_days": 30.4,
    "budget_fetch_days": 2,
    "budget_change_days": 10,
    "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRsvXNCZ0ubJr8D_yNcU5q6C0_HBa35K7oDK03KpO7Ca43UwdXaIdvVLWoXEmHHph0EREz5430Hm5yZ/pub?output=csv",
@@ -97583,15 +97583,15 @@
    "source": "umich",
    "state": "ok",
    "fetched_days": -0.0,
-   "changed_days": 12.5,
+   "changed_days": 13.5,
    "budget_fetch_days": 3,
    "budget_change_days": 40,
    "url": "http://www.sca.isr.umich.edu/files/tbmics.csv",
-   "file": "sources/umich/2026-12-03.json"
+   "file": "sources/umich/2026-12-04.json"
   }
  ],
  "operator_status": {
-  "generated_at": "2026-12-03T07:33:50Z",
+  "generated_at": "2026-12-04T08:01:24Z",
   "source_states": [
    {
     "attempts": 1,
@@ -97604,7 +97604,7 @@
     "required_action": "none",
     "evidence": [
      "fetched_days=-0.0; changed_days=-0.0; fetch_budget=3; change_budget=12",
-     "sources/aaii/2026-12-03.html sha256=23d7df5b3eb20ce9d6650f840dbe650d29f3d91c6c6dec21ab171b1bb7cd9f43"
+     "sources/aaii/2026-12-04.html sha256=b898daa537045fc5ac4c1391f61bae7e28bef7b388561540529e0709ea7069fa"
     ],
     "alert": false,
     "source": "aaii",
@@ -97613,7 +97613,7 @@
    {
     "attempts": 1,
     "last_error": "approve_president_trump_2025: HTTPError: 403 Client Error: Forbidden for url: https://civiqs.com/results/approve_president_trump_2025; approve_president_trump_2025.party-Republican: HTTPError: 403 Client Error: Forbidden for url: https://civiqs.com/results/approve_president_trump_2025?party=Republican; economy_us_now: HTTPError: 403 Client Error: Forbidden for url: https://civiqs.com/results/economy_us_now; economy_us_direction: HTTPError: 403 Client Error: Forbidden for url: https://civiqs.com/results/economy_us_direction; economy_family_retro: HTTPError: 403 Client Error: Forbidden for url: https://civiqs.com/results/economy_family_retro; inflation_impact: HTTPError: 403 Client Error: Forbidden for url: https://civiqs.com/results/inflation_impact; describe_feeling_us: HTTPError: 403 Client Error: Forbidden for url: https://civiqs.com/results/describe_feeling_us; approve_president_trump_2025.party-Democrat: HTTPError: 403 Client Error: Forbidden for url: https://civiqs.com/results/app",
-    "next_retry": "2026-12-03T13:33:50Z",
+    "next_retry": "2026-12-04T14:01:24Z",
     "next_lock": null,
     "next_deadline": null,
     "route": "ssa.series:civiqs",
@@ -97621,7 +97621,7 @@
     "required_action": "restore live access; the validated same-source archive may support forecasts but is not evidence of a new release",
     "evidence": [
      "civiqs/approve_president_trump_2025 (42 snapshots; newest 2026-11-30); civiqs/approve_president_trump_2025.age-18-34 (39 snapshots; newest 2026-11-30); civiqs/approve_president_trump_2025.age-35-49 (40 snapshots; newest 2026-11-30); civiqs/approve_president_trump_2025.age-50-64 (40 snapshots; newest 2026-11-30); civiqs/approve_president_trump_2025.age-65_ (40 snapshots; newest 2026-11-30); civiqs/approve_president_trump_2025.education-College_Graduate (41 snapshots; newest 2026-11-30); civiqs/approve_president_trump_2025.education-Non-College_Graduate (41 snapshots; newest 2026-11-30); civiqs/approve_president_trump_2025.education-Postgraduate (41 snapshots; newest 2026-11-30); civiqs/approve_president_trump_2025.gender-Female (41 snapshots; newest 2026-11-30); civiqs/approve_president_trump_2025.gender-Male (41 snapshots; newest 2026-11-30); civiqs/approve_president_trump_2025.party-Democrat (41 snapshots; newest 2026-11-30); civiqs/approve_president_trump_2025.party-Independent (40 snapshots; newest 2026-11-30); civiqs/approve_president_trump_2025.party-Republican (43 snapshots; newest 2026-11-30); civiqs/approve_president_trump_2025.race-Black_or_African-American (41 snapshots; newest 2026-11-30); civiqs/approve_president_trump_2025.race-Hispanic_Latino (41 snapshots; newest 2026-11-30); civiqs/approve_president_trump_2025.race-Other (41 snapshots; newest 2026-11-30); civiqs/approve_president_trump_2025.race-White (39 snapshots; newest 2026-11-30); civiqs/describe_feeling_us (41 snapshots; newest 2026-11-30); civiqs/economy_family_retro (42 snapshots; newest 2026-11-30); civiqs/economy_us_direction (42 snapshots; newest 2026-11-30); civiqs/economy_us_now (42 snapshots; newest 2026-11-30); civiqs/inflation_impact (42 snapshots; newest 2026-11-30)",
-     "fetched_days=3.3; changed_days=8.3; fetch_budget=2; change_budget=4; stale_keys=approve_president_trump_2025,approve_president_trump_2025.age-18-34,approve_president_trump_2025.age-35-49,approve_president_trump_2025.age-50-64,approve_president_trump_2025.age-65_,approve_president_trump_2025.education-College_Graduate,approve_president_trump_2025.education-Non-College_Graduate,approve_president_trump_2025.education-Postgraduate,approve_president_trump_2025.gender-Female,approve_president_trump_2025.gender-Male,approve_president_trump_2025.party-Democrat,approve_president_trump_2025.party-Independent,approve_president_trump_2025.party-Republican,approve_president_trump_2025.race-Black_or_African-American,approve_president_trump_2025.race-Hispanic_Latino,approve_president_trump_2025.race-Other,approve_president_trump_2025.race-White,economy_family_retro,economy_us_direction,economy_us_now,inflation_impact; failing_keys=approve_president_trump_2025,approve_president_trump_2025.age-18-34,approve_president_trump_2025.age-35-49,approve_president_trump_2025.age-50-64,approve_president_trump_2025.age-65_,approve_president_trump_2025.education-College_Graduate,approve_president_trump_2025.education-Non-College_Graduate,approve_president_trump_2025.education-Postgraduate,approve_president_trump_2025.gender-Female,approve_president_trump_2025.gender-Male,approve_president_trump_2025.party-Democrat,approve_president_trump_2025.party-Independent,approve_president_trump_2025.party-Republican,approve_president_trump_2025.race-Black_or_African-American,approve_president_trump_2025.race-Hispanic_Latino,approve_president_trump_2025.race-Other,approve_president_trump_2025.race-White,describe_feeling_us,economy_family_retro,economy_us_direction,economy_us_now,inflation_impact",
+     "fetched_days=4.3; changed_days=9.3; fetch_budget=2; change_budget=4; stale_keys=approve_president_trump_2025,approve_president_trump_2025.age-18-34,approve_president_trump_2025.age-35-49,approve_president_trump_2025.age-50-64,approve_president_trump_2025.age-65_,approve_president_trump_2025.education-College_Graduate,approve_president_trump_2025.education-Non-College_Graduate,approve_president_trump_2025.education-Postgraduate,approve_president_trump_2025.gender-Female,approve_president_trump_2025.gender-Male,approve_president_trump_2025.party-Democrat,approve_president_trump_2025.party-Independent,approve_president_trump_2025.party-Republican,approve_president_trump_2025.race-Black_or_African-American,approve_president_trump_2025.race-Hispanic_Latino,approve_president_trump_2025.race-Other,approve_president_trump_2025.race-White,economy_family_retro,economy_us_direction,economy_us_now,inflation_impact; failing_keys=approve_president_trump_2025,approve_president_trump_2025.age-18-34,approve_president_trump_2025.age-35-49,approve_president_trump_2025.age-50-64,approve_president_trump_2025.age-65_,approve_president_trump_2025.education-College_Graduate,approve_president_trump_2025.education-Non-College_Graduate,approve_president_trump_2025.education-Postgraduate,approve_president_trump_2025.gender-Female,approve_president_trump_2025.gender-Male,approve_president_trump_2025.party-Democrat,approve_president_trump_2025.party-Independent,approve_president_trump_2025.party-Republican,approve_president_trump_2025.race-Black_or_African-American,approve_president_trump_2025.race-Hispanic_Latino,approve_president_trump_2025.race-Other,approve_president_trump_2025.race-White,describe_feeling_us,economy_family_retro,economy_us_direction,economy_us_now,inflation_impact",
      "live attempt failed; same-source archive used"
     ],
     "alert": true,
@@ -97670,8 +97670,8 @@
     "estimated_spend": 0.0,
     "required_action": "none",
     "evidence": [
-     "fetched_days=-0.0; changed_days=0.0; fetch_budget=2; change_budget=7",
-     "sources/sb_approval/2026-12-03.csv sha256=445516f15b5a27ea9f5e5295f81673676851ba4aa3e9e811011194a61541d385"
+     "fetched_days=0.0; changed_days=0.0; fetch_budget=2; change_budget=7",
+     "sources/sb_approval/2026-12-04.csv sha256=2d25a8b4ea6824ce0ced5daee95b0cd1c101d8005df9b356260b28cd820cfe4f"
     ],
     "alert": false,
     "source": "sb_approval",
@@ -97679,15 +97679,15 @@
    },
    {
     "attempts": 1,
-    "last_error": "live attempt failed (RuntimeError: sb_generic HTTP 200 but newest observation is 2026-11-02, 31 days old: frozen page exceeds the 21-day freshness limit; refusing to archive changing wrapper bytes as a new release); no valid same-source archive was usable (RuntimeError: sb_generic HTTP 200 but newest observation is 2026-11-02, 31 days old: frozen page exceeds the 21-day freshness limit; refusing to archive changing wrapper bytes as a new release)",
-    "next_retry": "2026-12-03T13:33:50Z",
+    "last_error": "live attempt failed (RuntimeError: sb_generic HTTP 200 but newest observation is 2026-11-02, 32 days old: frozen page exceeds the 21-day freshness limit; refusing to archive changing wrapper bytes as a new release); no valid same-source archive was usable (RuntimeError: sb_generic HTTP 200 but newest observation is 2026-11-02, 32 days old: frozen page exceeds the 21-day freshness limit; refusing to archive changing wrapper bytes as a new release)",
+    "next_retry": "2026-12-04T14:01:24Z",
     "next_lock": null,
     "next_deadline": null,
     "route": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRsvXNCZ0ubJr8D_yNcU5q6C0_HBa35K7oDK03KpO7Ca43UwdXaIdvVLWoXEmHHph0EREz5430Hm5yZ/pub?output=csv",
     "estimated_spend": 0.0,
     "required_action": "inspect upstream freshness; do not resolve a new round until the source moves",
     "evidence": [
-     "fetched_days=9.3; changed_days=29.3; fetch_budget=2; change_budget=10"
+     "fetched_days=10.3; changed_days=30.4; fetch_budget=2; change_budget=10"
     ],
     "alert": true,
     "source": "sb_generic",
@@ -97711,8 +97711,8 @@
    },
    {
     "attempts": 1,
-    "last_error": "Tesla.geo-US: RuntimeError: Google Trends rate-limited this address (HTTP 429). Not retried in-process: the next scheduled refresh retries, and registered series serve their archive until then.; iPhone.geo-US: RuntimeError: Google Trends rate-limited this address (HTTP 429). Not retried in-process: the next scheduled refresh retries, and registered series serve their archive until then.",
-    "next_retry": "2026-12-03T13:33:50Z",
+    "last_error": "iPhone.geo-US: RuntimeError: Google Trends rate-limited this address (HTTP 429). Not retried in-process: the next scheduled refresh retries, and registered series serve their archive until then.",
+    "next_retry": "2026-12-04T14:01:24Z",
     "next_lock": null,
     "next_deadline": null,
     "route": "ssa.series:trends",
@@ -97720,7 +97720,7 @@
     "required_action": "restore live access; the validated same-source archive may support forecasts but is not evidence of a new release",
     "evidence": [
      "live attempt failed; same-source archive used",
-     "trends/Tesla.geo-US (107 snapshots; newest 2026-12-02); trends/iPhone.geo-US (107 snapshots; newest 2026-12-02)"
+     "trends/iPhone.geo-US (107 snapshots; newest 2026-12-02)"
     ],
     "alert": true,
     "source": "trends",
@@ -97752,8 +97752,8 @@
     "estimated_spend": 0.0,
     "required_action": "none",
     "evidence": [
-     "fetched_days=-0.0; changed_days=12.5; fetch_budget=3; change_budget=40",
-     "sources/umich/2026-12-03.json sha256=57847136a2cda4acf4bcbdc67418d1a83c8281da1bc6efeb1c37975c8c7868bc"
+     "fetched_days=-0.0; changed_days=13.5; fetch_budget=3; change_budget=40",
+     "sources/umich/2026-12-04.json sha256=57847136a2cda4acf4bcbdc67418d1a83c8281da1bc6efeb1c37975c8c7868bc"
     ],
     "alert": false,
     "source": "umich",
@@ -97838,14 +97838,14 @@
     "kind": "source",
     "id": "sb_generic",
     "state": "stale",
-    "last_error": "live attempt failed (RuntimeError: sb_generic HTTP 200 but newest observation is 2026-11-02, 31 days old: frozen page exceeds the 21-day freshness limit; refusing to archive changing wrapper bytes as a new release); no valid same-source archive was usable (RuntimeError: sb_generic HTTP 200 but newest observation is 2026-11-02, 31 days old: frozen page exceeds the 21-day freshness limit; refusing to archive changing wrapper bytes as a new release)",
+    "last_error": "live attempt failed (RuntimeError: sb_generic HTTP 200 but newest observation is 2026-11-02, 32 days old: frozen page exceeds the 21-day freshness limit; refusing to archive changing wrapper bytes as a new release); no valid same-source archive was usable (RuntimeError: sb_generic HTTP 200 but newest observation is 2026-11-02, 32 days old: frozen page exceeds the 21-day freshness limit; refusing to archive changing wrapper bytes as a new release)",
     "required_action": "inspect upstream freshness; do not resolve a new round until the source moves"
    },
    {
     "kind": "source",
     "id": "trends",
     "state": "stale",
-    "last_error": "Tesla.geo-US: RuntimeError: Google Trends rate-limited this address (HTTP 429). Not retried in-process: the next scheduled refresh retries, and registered series serve their archive until then.; iPhone.geo-US: RuntimeError: Google Trends rate-limited this address (HTTP 429). Not retried in-process: the next scheduled refresh retries, and registered series serve their archive until then.",
+    "last_error": "iPhone.geo-US: RuntimeError: Google Trends rate-limited this address (HTTP 429). Not retried in-process: the next scheduled refresh retries, and registered series serve their archive until then.",
     "required_action": "restore live access; the validated same-source archive may support forecasts but is not evidence of a new release"
    }
   ]
