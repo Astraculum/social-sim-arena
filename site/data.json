@@ -1,35 +1,35 @@
 {
- "generated_at": "2026-12-15T14:02:02Z",
+ "generated_at": "2026-12-16T08:40:41Z",
  "season": 0,
  "trackers": {
   "trump_approval_avg": {
    "label": "Trump approval, adjusted average",
    "unit": "% approve",
    "value": 38.6,
-   "asof": "2026-12-07",
-   "delta_30d": 0.2,
-   "n_polls_window": 31,
+   "asof": "2026-12-12",
+   "delta_30d": 0.7,
+   "n_polls_window": 32,
    "source": "Silver Bulletin poll database, house-effect adjusted here, 21-day window"
   },
   "yougov_approval": {
    "label": "Economist/YouGov, latest wave",
    "unit": "% approve",
-   "value": 35.0,
-   "asof": "2026-12-05",
+   "value": 34.0,
+   "asof": "2026-12-12",
    "source": "Silver Bulletin poll database (poll-level)"
   },
   "yougov_rv_approval": {
    "label": "Economist/YouGov registered voters, latest wave",
    "unit": "% approve",
-   "value": 38.0,
-   "asof": "2026-12-05",
+   "value": 39.0,
+   "asof": "2026-12-12",
    "source": "Silver Bulletin poll database (poll-level)"
   },
   "mc_approval": {
    "label": "Morning Consult, latest wave",
    "unit": "% approve",
    "value": 41.0,
-   "asof": "2026-12-05",
+   "asof": "2026-12-12",
    "source": "Silver Bulletin poll database (poll-level)"
   },
   "umich_sentiment": {
@@ -75710,166 +75710,166 @@
    "overall": [
     {
      "entrant": "crowd",
-     "rounds": 321,
-     "mean_crps": 1.595,
+     "rounds": 323,
+     "mean_crps": 1.589,
      "mean_skill": 0.045
     },
     {
      "entrant": "ewma",
-     "rounds": 321,
-     "mean_crps": 1.606,
-     "mean_skill": 0.039
+     "rounds": 323,
+     "mean_crps": 1.599,
+     "mean_skill": 0.038
     },
     {
      "entrant": "persistence",
-     "rounds": 321,
-     "mean_crps": 1.671,
+     "rounds": 323,
+     "mean_crps": 1.663,
      "mean_skill": 0.0
     },
     {
      "entrant": "trend",
-     "rounds": 321,
-     "mean_crps": 1.886,
+     "rounds": 323,
+     "mean_crps": 1.878,
      "mean_skill": -0.129
     },
     {
      "entrant": "climatology",
-     "rounds": 321,
-     "mean_crps": 2.915,
-     "mean_skill": -0.745
+     "rounds": 323,
+     "mean_crps": 2.901,
+     "mean_skill": -0.744
     }
    ],
    "spans": {
     "all": [
      {
       "entrant": "crowd",
-      "rounds": 321,
-      "mean_crps": 1.595,
+      "rounds": 323,
+      "mean_crps": 1.589,
       "mean_skill": 0.045
      },
      {
       "entrant": "ewma",
-      "rounds": 321,
-      "mean_crps": 1.606,
-      "mean_skill": 0.039
+      "rounds": 323,
+      "mean_crps": 1.599,
+      "mean_skill": 0.038
      },
      {
       "entrant": "persistence",
-      "rounds": 321,
-      "mean_crps": 1.671,
+      "rounds": 323,
+      "mean_crps": 1.663,
       "mean_skill": 0.0
      },
      {
       "entrant": "trend",
-      "rounds": 321,
-      "mean_crps": 1.886,
+      "rounds": 323,
+      "mean_crps": 1.878,
       "mean_skill": -0.129
      },
      {
       "entrant": "climatology",
-      "rounds": 321,
-      "mean_crps": 2.915,
-      "mean_skill": -0.745
+      "rounds": 323,
+      "mean_crps": 2.901,
+      "mean_skill": -0.744
      }
     ],
     "m6": [
      {
       "entrant": "ewma",
       "rounds": 53,
-      "mean_crps": 0.904,
-      "mean_skill": 0.248
+      "mean_crps": 0.905,
+      "mean_skill": 0.245
      },
      {
       "entrant": "crowd",
       "rounds": 53,
       "mean_crps": 0.935,
-      "mean_skill": 0.222
+      "mean_skill": 0.221
      },
      {
       "entrant": "trend",
       "rounds": 53,
-      "mean_crps": 1.042,
-      "mean_skill": 0.134
+      "mean_crps": 1.037,
+      "mean_skill": 0.135
      },
      {
       "entrant": "persistence",
       "rounds": 53,
-      "mean_crps": 1.202,
+      "mean_crps": 1.199,
       "mean_skill": 0.0
      },
      {
       "entrant": "climatology",
       "rounds": 53,
-      "mean_crps": 1.319,
-      "mean_skill": -0.097
+      "mean_crps": 1.306,
+      "mean_skill": -0.089
      }
     ],
     "d30": [
      {
       "entrant": "crowd",
       "rounds": 11,
-      "mean_crps": 1.128,
-      "mean_skill": 0.267
+      "mean_crps": 0.896,
+      "mean_skill": 0.289
      },
      {
       "entrant": "ewma",
       "rounds": 11,
-      "mean_crps": 1.14,
-      "mean_skill": 0.258
-     },
-     {
-      "entrant": "trend",
-      "rounds": 11,
-      "mean_crps": 1.165,
-      "mean_skill": 0.242
+      "mean_crps": 0.939,
+      "mean_skill": 0.255
      },
      {
       "entrant": "climatology",
       "rounds": 11,
-      "mean_crps": 1.355,
-      "mean_skill": 0.119
+      "mean_crps": 1.023,
+      "mean_skill": 0.189
+     },
+     {
+      "entrant": "trend",
+      "rounds": 11,
+      "mean_crps": 1.055,
+      "mean_skill": 0.163
      },
      {
       "entrant": "persistence",
       "rounds": 11,
-      "mean_crps": 1.538,
+      "mean_crps": 1.261,
       "mean_skill": 0.0
      }
     ],
     "last": [
      {
+      "entrant": "persistence",
+      "rounds": 2,
+      "mean_crps": 0.479,
+      "mean_skill": 0.0
+     },
+     {
       "entrant": "ewma",
       "rounds": 2,
-      "mean_crps": 0.412,
-      "mean_skill": 0.495
+      "mean_crps": 0.49,
+      "mean_skill": -0.023
      },
      {
       "entrant": "crowd",
       "rounds": 2,
-      "mean_crps": 0.475,
-      "mean_skill": 0.418
-     },
-     {
-      "entrant": "climatology",
-      "rounds": 2,
-      "mean_crps": 0.548,
-      "mean_skill": 0.329
+      "mean_crps": 0.491,
+      "mean_skill": -0.025
      },
      {
       "entrant": "trend",
       "rounds": 2,
-      "mean_crps": 0.666,
-      "mean_skill": 0.183
+      "mean_crps": 0.534,
+      "mean_skill": -0.115
      },
      {
-      "entrant": "persistence",
+      "entrant": "climatology",
       "rounds": 2,
-      "mean_crps": 0.816,
-      "mean_skill": 0.0
+      "mean_crps": 0.717,
+      "mean_skill": -0.497
      }
     ]
    },
-   "n_rounds": 321,
+   "n_rounds": 323,
    "trajectory": [
     {
      "date": "2015-11-01",
@@ -75897,8 +75897,8 @@
      }
     },
     {
-     "date": "2016-09-01",
-     "n": 21,
+     "date": "2016-10-01",
+     "n": 22,
      "ranks": {
       "ewma": 1,
       "crowd": 2,
@@ -75907,18 +75907,18 @@
       "climatology": 5
      },
      "skills": {
-      "ewma": 0.115,
+      "ewma": 0.114,
       "crowd": 0.1,
       "persistence": 0.0,
-      "trend": -0.043,
-      "climatology": -0.995
+      "trend": -0.019,
+      "climatology": -0.926
      },
      "crps": {
-      "ewma": 1.705,
-      "crowd": 1.735,
-      "persistence": 1.927,
-      "trend": 2.01,
-      "climatology": 3.844
+      "ewma": 1.757,
+      "crowd": 1.785,
+      "persistence": 1.983,
+      "trend": 2.02,
+      "climatology": 3.819
      }
     },
     {
@@ -75997,28 +75997,28 @@
      }
     },
     {
-     "date": "2020-04-01",
-     "n": 64,
+     "date": "2020-05-01",
+     "n": 65,
      "ranks": {
       "crowd": 1,
-      "ewma": 2,
-      "persistence": 3,
+      "persistence": 2,
+      "ewma": 3,
       "trend": 4,
       "climatology": 5
      },
      "skills": {
-      "crowd": 0.065,
-      "ewma": 0.044,
+      "crowd": 0.02,
       "persistence": 0.0,
-      "trend": -0.127,
-      "climatology": -0.399
+      "ewma": -0.03,
+      "trend": -0.177,
+      "climatology": -0.536
      },
      "crps": {
-      "crowd": 2.084,
-      "ewma": 2.131,
-      "persistence": 2.229,
-      "trend": 2.512,
-      "climatology": 3.119
+      "crowd": 2.157,
+      "persistence": 2.201,
+      "ewma": 2.268,
+      "trend": 2.591,
+      "climatology": 3.38
      }
     },
     {
@@ -76072,8 +76072,8 @@
      }
     },
     {
-     "date": "2022-12-01",
-     "n": 96,
+     "date": "2023-01-01",
+     "n": 97,
      "ranks": {
       "crowd": 1,
       "ewma": 2,
@@ -76082,23 +76082,23 @@
       "climatology": 5
      },
      "skills": {
-      "crowd": 0.034,
-      "ewma": 0.03,
+      "crowd": 0.039,
+      "ewma": 0.029,
       "persistence": 0.0,
-      "trend": -0.143,
-      "climatology": -0.944
+      "trend": -0.135,
+      "climatology": -0.923
      },
      "crps": {
-      "crowd": 2.486,
-      "ewma": 2.497,
-      "persistence": 2.574,
+      "crowd": 2.49,
+      "ewma": 2.516,
+      "persistence": 2.592,
       "trend": 2.942,
-      "climatology": 5.005
+      "climatology": 4.984
      }
     },
     {
-     "date": "2023-11-01",
-     "n": 107,
+     "date": "2023-12-01",
+     "n": 108,
      "ranks": {
       "crowd": 1,
       "ewma": 2,
@@ -76107,18 +76107,18 @@
       "climatology": 5
      },
      "skills": {
-      "crowd": 0.053,
-      "ewma": 0.037,
+      "crowd": 0.063,
+      "ewma": 0.049,
       "persistence": 0.0,
-      "trend": -0.121,
-      "climatology": -0.833
+      "trend": -0.101,
+      "climatology": -0.802
      },
      "crps": {
-      "crowd": 2.475,
-      "ewma": 2.517,
-      "persistence": 2.614,
-      "trend": 2.93,
-      "climatology": 4.79
+      "crowd": 2.492,
+      "ewma": 2.528,
+      "persistence": 2.659,
+      "trend": 2.929,
+      "climatology": 4.791
      }
     },
     {
@@ -76147,8 +76147,8 @@
      }
     },
     {
-     "date": "2025-04-01",
-     "n": 128,
+     "date": "2025-04-05",
+     "n": 129,
      "ranks": {
       "crowd": 1,
       "persistence": 2,
@@ -76157,23 +76157,23 @@
       "climatology": 5
      },
      "skills": {
-      "crowd": 0.022,
+      "crowd": 0.021,
       "persistence": 0.0,
-      "ewma": -0.01,
-      "trend": -0.179,
-      "climatology": -0.822
+      "ewma": -0.012,
+      "trend": -0.178,
+      "climatology": -0.826
      },
      "crps": {
-      "crowd": 2.579,
-      "persistence": 2.636,
-      "ewma": 2.662,
-      "trend": 3.108,
-      "climatology": 4.802
+      "crowd": 2.566,
+      "persistence": 2.62,
+      "ewma": 2.651,
+      "trend": 3.086,
+      "climatology": 4.783
      }
     },
     {
-     "date": "2025-05-03",
-     "n": 139,
+     "date": "2025-05-10",
+     "n": 140,
      "ranks": {
       "crowd": 1,
       "persistence": 2,
@@ -76184,21 +76184,21 @@
      "skills": {
       "crowd": 0.003,
       "persistence": 0.0,
-      "ewma": -0.037,
-      "trend": -0.187,
-      "climatology": -0.896
+      "ewma": -0.036,
+      "trend": -0.191,
+      "climatology": -0.897
      },
      "crps": {
-      "crowd": 2.473,
-      "persistence": 2.48,
-      "ewma": 2.571,
-      "trend": 2.946,
-      "climatology": 4.704
+      "crowd": 2.46,
+      "persistence": 2.467,
+      "ewma": 2.557,
+      "trend": 2.938,
+      "climatology": 4.681
      }
     },
     {
-     "date": "2025-06-07",
-     "n": 150,
+     "date": "2025-06-14",
+     "n": 151,
      "ranks": {
       "crowd": 1,
       "persistence": 2,
@@ -76207,48 +76207,48 @@
       "climatology": 5
      },
      "skills": {
-      "crowd": 0.015,
+      "crowd": 0.013,
+      "persistence": 0.0,
+      "ewma": -0.022,
+      "trend": -0.196,
+      "climatology": -0.86
+     },
+     "crps": {
+      "crowd": 2.358,
+      "persistence": 2.388,
+      "ewma": 2.441,
+      "trend": 2.855,
+      "climatology": 4.441
+     }
+    },
+    {
+     "date": "2025-07-19",
+     "n": 162,
+     "ranks": {
+      "crowd": 1,
+      "persistence": 2,
+      "ewma": 3,
+      "trend": 4,
+      "climatology": 5
+     },
+     "skills": {
+      "crowd": 0.011,
       "persistence": 0.0,
       "ewma": -0.021,
-      "trend": -0.191,
-      "climatology": -0.859
+      "trend": -0.208,
+      "climatology": -0.861
      },
      "crps": {
-      "crowd": 2.359,
-      "persistence": 2.395,
-      "ewma": 2.445,
-      "trend": 2.854,
-      "climatology": 4.452
-     }
-    },
-    {
-     "date": "2025-07-12",
-     "n": 160,
-     "ranks": {
-      "crowd": 1,
-      "persistence": 2,
-      "ewma": 3,
-      "trend": 4,
-      "climatology": 5
-     },
-     "skills": {
-      "crowd": 0.01,
-      "persistence": 0.0,
-      "ewma": -0.023,
-      "trend": -0.209,
-      "climatology": -0.865
-     },
-     "crps": {
-      "crowd": 2.281,
-      "persistence": 2.304,
-      "ewma": 2.358,
-      "trend": 2.786,
-      "climatology": 4.296
+      "crowd": 2.262,
+      "persistence": 2.287,
+      "ewma": 2.336,
+      "trend": 2.764,
+      "climatology": 4.257
      }
     },
     {
      "date": "2025-08-16",
-     "n": 171,
+     "n": 172,
      "ranks": {
       "crowd": 1,
       "persistence": 2,
@@ -76259,21 +76259,21 @@
      "skills": {
       "crowd": 0.018,
       "persistence": 0.0,
-      "ewma": -0.008,
-      "trend": -0.197,
-      "climatology": -0.847
+      "ewma": -0.009,
+      "trend": -0.198,
+      "climatology": -0.846
      },
      "crps": {
-      "crowd": 2.194,
-      "persistence": 2.235,
-      "ewma": 2.253,
-      "trend": 2.676,
-      "climatology": 4.128
+      "crowd": 2.184,
+      "persistence": 2.224,
+      "ewma": 2.243,
+      "trend": 2.664,
+      "climatology": 4.106
      }
     },
     {
      "date": "2025-09-20",
-     "n": 182,
+     "n": 183,
      "ranks": {
       "crowd": 1,
       "persistence": 2,
@@ -76286,19 +76286,19 @@
       "persistence": 0.0,
       "ewma": -0.009,
       "trend": -0.198,
-      "climatology": -0.854
+      "climatology": -0.853
      },
      "crps": {
-      "crowd": 2.107,
-      "persistence": 2.141,
-      "ewma": 2.159,
-      "trend": 2.564,
-      "climatology": 3.968
+      "crowd": 2.097,
+      "persistence": 2.131,
+      "ewma": 2.15,
+      "trend": 2.552,
+      "climatology": 3.948
      }
     },
     {
      "date": "2025-10-25",
-     "n": 193,
+     "n": 194,
      "ranks": {
       "crowd": 1,
       "persistence": 2,
@@ -76309,46 +76309,21 @@
      "skills": {
       "crowd": 0.014,
       "persistence": 0.0,
-      "ewma": -0.009,
-      "trend": -0.196,
-      "climatology": -0.866
+      "ewma": -0.008,
+      "trend": -0.195,
+      "climatology": -0.864
      },
      "crps": {
-      "crowd": 2.023,
-      "persistence": 2.052,
-      "ewma": 2.069,
-      "trend": 2.454,
-      "climatology": 3.828
+      "crowd": 2.015,
+      "persistence": 2.044,
+      "ewma": 2.06,
+      "trend": 2.443,
+      "climatology": 3.81
      }
     },
     {
-     "date": "2025-11-22",
-     "n": 203,
-     "ranks": {
-      "crowd": 1,
-      "persistence": 2,
-      "ewma": 3,
-      "trend": 4,
-      "climatology": 5
-     },
-     "skills": {
-      "crowd": 0.011,
-      "persistence": 0.0,
-      "ewma": -0.009,
-      "trend": -0.193,
-      "climatology": -0.869
-     },
-     "crps": {
-      "crowd": 1.978,
-      "persistence": 2.0,
-      "ewma": 2.019,
-      "trend": 2.385,
-      "climatology": 3.738
-     }
-    },
-    {
-     "date": "2025-12-27",
-     "n": 214,
+     "date": "2025-11-28",
+     "n": 205,
      "ranks": {
       "crowd": 1,
       "persistence": 2,
@@ -76359,21 +76334,46 @@
      "skills": {
       "crowd": 0.012,
       "persistence": 0.0,
-      "ewma": -0.007,
-      "trend": -0.195,
-      "climatology": -0.864
+      "ewma": -0.008,
+      "trend": -0.192,
+      "climatology": -0.866
      },
      "crps": {
-      "crowd": 1.914,
-      "persistence": 1.938,
-      "ewma": 1.952,
-      "trend": 2.315,
-      "climatology": 3.611
+      "crowd": 1.962,
+      "persistence": 1.986,
+      "ewma": 2.002,
+      "trend": 2.368,
+      "climatology": 3.705
+     }
+    },
+    {
+     "date": "2025-12-27",
+     "n": 215,
+     "ranks": {
+      "crowd": 1,
+      "persistence": 2,
+      "ewma": 3,
+      "trend": 4,
+      "climatology": 5
+     },
+     "skills": {
+      "crowd": 0.012,
+      "persistence": 0.0,
+      "ewma": -0.008,
+      "trend": -0.193,
+      "climatology": -0.862
+     },
+     "crps": {
+      "crowd": 1.91,
+      "persistence": 1.933,
+      "ewma": 1.948,
+      "trend": 2.307,
+      "climatology": 3.6
      }
     },
     {
      "date": "2026-01-31",
-     "n": 225,
+     "n": 226,
      "ranks": {
       "crowd": 1,
       "persistence": 2,
@@ -76389,66 +76389,16 @@
       "climatology": -0.841
      },
      "crps": {
-      "crowd": 1.862,
-      "persistence": 1.895,
-      "ewma": 1.897,
-      "trend": 2.255,
-      "climatology": 3.488
+      "crowd": 1.856,
+      "persistence": 1.888,
+      "ewma": 1.89,
+      "trend": 2.247,
+      "climatology": 3.475
      }
     },
     {
-     "date": "2026-02-28",
-     "n": 235,
-     "ranks": {
-      "crowd": 1,
-      "persistence": 2,
-      "ewma": 3,
-      "trend": 4,
-      "climatology": 5
-     },
-     "skills": {
-      "crowd": 0.017,
-      "persistence": 0.0,
-      "ewma": -0.002,
-      "trend": -0.19,
-      "climatology": -0.839
-     },
-     "crps": {
-      "crowd": 1.82,
-      "persistence": 1.851,
-      "ewma": 1.855,
-      "trend": 2.203,
-      "climatology": 3.406
-     }
-    },
-    {
-     "date": "2026-04-01",
-     "n": 246,
-     "ranks": {
-      "crowd": 1,
-      "ewma": 2,
-      "persistence": 3,
-      "trend": 4,
-      "climatology": 5
-     },
-     "skills": {
-      "crowd": 0.017,
-      "ewma": 0.003,
-      "persistence": 0.0,
-      "trend": -0.18,
-      "climatology": -0.843
-     },
-     "crps": {
-      "crowd": 1.793,
-      "ewma": 1.818,
-      "persistence": 1.824,
-      "trend": 2.151,
-      "climatology": 3.36
-     }
-    },
-    {
-     "date": "2026-05-01",
-     "n": 257,
+     "date": "2026-03-01",
+     "n": 237,
      "ranks": {
       "crowd": 1,
       "ewma": 2,
@@ -76458,22 +76408,72 @@
      },
      "skills": {
       "crowd": 0.018,
-      "ewma": 0.003,
+      "ewma": 0.001,
       "persistence": 0.0,
-      "trend": -0.174,
-      "climatology": -0.832
+      "trend": -0.187,
+      "climatology": -0.843
      },
      "crps": {
-      "crowd": 1.764,
-      "ewma": 1.791,
-      "persistence": 1.795,
-      "trend": 2.108,
-      "climatology": 3.289
+      "crowd": 1.815,
+      "ewma": 1.846,
+      "persistence": 1.848,
+      "trend": 2.193,
+      "climatology": 3.407
      }
     },
     {
-     "date": "2026-06-01",
-     "n": 268,
+     "date": "2026-04-04",
+     "n": 248,
+     "ranks": {
+      "crowd": 1,
+      "ewma": 2,
+      "persistence": 3,
+      "trend": 4,
+      "climatology": 5
+     },
+     "skills": {
+      "crowd": 0.021,
+      "ewma": 0.006,
+      "persistence": 0.0,
+      "trend": -0.175,
+      "climatology": -0.831
+     },
+     "crps": {
+      "crowd": 1.784,
+      "ewma": 1.811,
+      "persistence": 1.822,
+      "trend": 2.141,
+      "climatology": 3.337
+     }
+    },
+    {
+     "date": "2026-05-02",
+     "n": 258,
+     "ranks": {
+      "crowd": 1,
+      "ewma": 2,
+      "persistence": 3,
+      "trend": 4,
+      "climatology": 5
+     },
+     "skills": {
+      "crowd": 0.017,
+      "ewma": 0.002,
+      "persistence": 0.0,
+      "trend": -0.174,
+      "climatology": -0.833
+     },
+     "crps": {
+      "crowd": 1.761,
+      "ewma": 1.787,
+      "persistence": 1.791,
+      "trend": 2.103,
+      "climatology": 3.283
+     }
+    },
+    {
+     "date": "2026-06-06",
+     "n": 269,
      "ranks": {
       "crowd": 1,
       "ewma": 2,
@@ -76485,20 +76485,20 @@
       "crowd": 0.021,
       "ewma": 0.01,
       "persistence": 0.0,
-      "trend": -0.164,
-      "climatology": -0.832
+      "trend": -0.165,
+      "climatology": -0.835
      },
      "crps": {
-      "crowd": 1.726,
-      "ewma": 1.745,
-      "persistence": 1.763,
-      "trend": 2.053,
-      "climatology": 3.23
+      "crowd": 1.721,
+      "ewma": 1.74,
+      "persistence": 1.758,
+      "trend": 2.047,
+      "climatology": 3.225
      }
     },
     {
-     "date": "2026-07-04",
-     "n": 278,
+     "date": "2026-07-11",
+     "n": 280,
      "ranks": {
       "crowd": 1,
       "ewma": 2,
@@ -76507,23 +76507,23 @@
       "climatology": 5
      },
      "skills": {
-      "crowd": 0.031,
-      "ewma": 0.018,
+      "crowd": 0.033,
+      "ewma": 0.02,
       "persistence": 0.0,
-      "trend": -0.155,
-      "climatology": -0.792
+      "trend": -0.152,
+      "climatology": -0.785
      },
      "crps": {
-      "crowd": 1.703,
-      "ewma": 1.725,
-      "persistence": 1.757,
-      "trend": 2.029,
-      "climatology": 3.15
+      "crowd": 1.697,
+      "ewma": 1.719,
+      "persistence": 1.754,
+      "trend": 2.021,
+      "climatology": 3.131
      }
     },
     {
-     "date": "2026-08-08",
-     "n": 289,
+     "date": "2026-08-14",
+     "n": 291,
      "ranks": {
       "crowd": 1,
       "ewma": 2,
@@ -76532,23 +76532,23 @@
       "climatology": 5
      },
      "skills": {
-      "crowd": 0.037,
-      "ewma": 0.027,
+      "crowd": 0.036,
+      "ewma": 0.026,
       "persistence": 0.0,
-      "trend": -0.144,
+      "trend": -0.146,
       "climatology": -0.77
      },
      "crps": {
-      "crowd": 1.676,
-      "ewma": 1.692,
-      "persistence": 1.74,
-      "trend": 1.991,
-      "climatology": 3.079
+      "crowd": 1.669,
+      "ewma": 1.686,
+      "persistence": 1.731,
+      "trend": 1.984,
+      "climatology": 3.064
      }
     },
     {
-     "date": "2026-09-12",
-     "n": 300,
+     "date": "2026-09-19",
+     "n": 301,
      "ranks": {
       "crowd": 1,
       "ewma": 2,
@@ -76560,20 +76560,20 @@
       "crowd": 0.037,
       "ewma": 0.028,
       "persistence": 0.0,
-      "trend": -0.144,
-      "climatology": -0.766
+      "trend": -0.143,
+      "climatology": -0.767
      },
      "crps": {
-      "crowd": 1.643,
-      "ewma": 1.658,
-      "persistence": 1.706,
-      "trend": 1.951,
-      "climatology": 3.013
+      "crowd": 1.639,
+      "ewma": 1.654,
+      "persistence": 1.702,
+      "trend": 1.946,
+      "climatology": 3.007
      }
     },
     {
-     "date": "2026-11-01",
-     "n": 310,
+     "date": "2026-11-10",
+     "n": 312,
      "ranks": {
       "crowd": 1,
       "ewma": 2,
@@ -76583,22 +76583,22 @@
      },
      "skills": {
       "crowd": 0.038,
-      "ewma": 0.031,
+      "ewma": 0.033,
       "persistence": 0.0,
-      "trend": -0.141,
-      "climatology": -0.773
+      "trend": -0.137,
+      "climatology": -0.769
      },
      "crps": {
-      "crowd": 1.612,
+      "crowd": 1.613,
       "ewma": 1.623,
-      "persistence": 1.675,
-      "trend": 1.912,
-      "climatology": 2.97
+      "persistence": 1.677,
+      "trend": 1.907,
+      "climatology": 2.967
      }
     },
     {
-     "date": "2026-12-05",
-     "n": 321,
+     "date": "2026-12-12",
+     "n": 323,
      "ranks": {
       "crowd": 1,
       "ewma": 2,
@@ -76608,17 +76608,17 @@
      },
      "skills": {
       "crowd": 0.045,
-      "ewma": 0.039,
+      "ewma": 0.038,
       "persistence": 0.0,
       "trend": -0.129,
-      "climatology": -0.745
+      "climatology": -0.744
      },
      "crps": {
-      "crowd": 1.595,
-      "ewma": 1.606,
-      "persistence": 1.671,
-      "trend": 1.886,
-      "climatology": 2.915
+      "crowd": 1.589,
+      "ewma": 1.599,
+      "persistence": 1.663,
+      "trend": 1.878,
+      "climatology": 2.901
      }
     }
    ],
@@ -76658,65 +76658,65 @@
     "yougov_approval": [
      {
       "entrant": "ewma",
-      "rounds": 81,
-      "mean_crps": 0.864,
-      "mean_skill": 0.175
+      "rounds": 82,
+      "mean_crps": 0.862,
+      "mean_skill": 0.172
      },
      {
       "entrant": "crowd",
-      "rounds": 81,
-      "mean_crps": 0.917,
-      "mean_skill": 0.124
+      "rounds": 82,
+      "mean_crps": 0.914,
+      "mean_skill": 0.122
      },
      {
       "entrant": "trend",
-      "rounds": 81,
-      "mean_crps": 1.004,
-      "mean_skill": 0.041
+      "rounds": 82,
+      "mean_crps": 1.0,
+      "mean_skill": 0.04
      },
      {
       "entrant": "persistence",
-      "rounds": 81,
-      "mean_crps": 1.047,
+      "rounds": 82,
+      "mean_crps": 1.041,
       "mean_skill": 0.0
      },
      {
       "entrant": "climatology",
-      "rounds": 81,
-      "mean_crps": 1.376,
-      "mean_skill": -0.315
+      "rounds": 82,
+      "mean_crps": 1.371,
+      "mean_skill": -0.317
      }
     ],
     "mc_approval": [
      {
       "entrant": "ewma",
-      "rounds": 96,
-      "mean_crps": 0.63,
-      "mean_skill": 0.119
+      "rounds": 97,
+      "mean_crps": 0.626,
+      "mean_skill": 0.12
      },
      {
       "entrant": "crowd",
-      "rounds": 96,
-      "mean_crps": 0.634,
+      "rounds": 97,
+      "mean_crps": 0.631,
       "mean_skill": 0.113
      },
      {
       "entrant": "trend",
-      "rounds": 96,
-      "mean_crps": 0.677,
-      "mean_skill": 0.054
+      "rounds": 97,
+      "mean_crps": 0.674,
+      "mean_skill": 0.053
      },
      {
       "entrant": "persistence",
-      "rounds": 96,
-      "mean_crps": 0.715,
+      "rounds": 97,
+      "mean_crps": 0.711,
       "mean_skill": 0.0
      },
      {
       "entrant": "climatology",
-      "rounds": 96,
-      "mean_crps": 0.897,
-      "mean_skill": -0.255
+      "rounds": 97,
+      "mean_crps": 0.893,
+      "mean_skill": -0.256
      }
     ]
    }
@@ -84621,324 +84621,324 @@
  "charts": {
   "approval_avg": [
    {
-    "date": "2025-06-02",
-    "value": 47.37
+    "date": "2025-06-07",
+    "value": 46.79
    },
    {
-    "date": "2025-06-09",
-    "value": 46.84
+    "date": "2025-06-14",
+    "value": 46.28
    },
    {
-    "date": "2025-06-16",
-    "value": 46.72
+    "date": "2025-06-21",
+    "value": 46.65
    },
    {
-    "date": "2025-06-23",
-    "value": 46.6
+    "date": "2025-06-28",
+    "value": 46.29
    },
    {
-    "date": "2025-06-30",
-    "value": 46.27
+    "date": "2025-07-05",
+    "value": 46.19
    },
    {
-    "date": "2025-07-07",
-    "value": 45.64
+    "date": "2025-07-12",
+    "value": 45.23
    },
    {
-    "date": "2025-07-14",
-    "value": 44.92
+    "date": "2025-07-19",
+    "value": 44.82
    },
    {
-    "date": "2025-07-21",
-    "value": 44.81
-   },
-   {
-    "date": "2025-07-28",
+    "date": "2025-07-26",
     "value": 44.69
    },
    {
-    "date": "2025-08-04",
+    "date": "2025-08-02",
     "value": 44.72
    },
    {
-    "date": "2025-08-11",
-    "value": 44.33
+    "date": "2025-08-09",
+    "value": 44.48
    },
    {
-    "date": "2025-08-18",
-    "value": 45.01
-   },
-   {
-    "date": "2025-08-25",
-    "value": 45.11
-   },
-   {
-    "date": "2025-09-01",
-    "value": 44.92
-   },
-   {
-    "date": "2025-09-08",
-    "value": 44.93
-   },
-   {
-    "date": "2025-09-15",
-    "value": 45.26
-   },
-   {
-    "date": "2025-09-22",
-    "value": 45.21
-   },
-   {
-    "date": "2025-09-29",
+    "date": "2025-08-16",
     "value": 44.8
    },
    {
-    "date": "2025-10-06",
-    "value": 44.77
+    "date": "2025-08-23",
+    "value": 45.05
    },
    {
-    "date": "2025-10-13",
-    "value": 44.91
+    "date": "2025-08-30",
+    "value": 45.05
    },
    {
-    "date": "2025-10-20",
-    "value": 44.88
+    "date": "2025-09-06",
+    "value": 44.89
    },
    {
-    "date": "2025-10-27",
-    "value": 44.15
+    "date": "2025-09-13",
+    "value": 45.01
    },
    {
-    "date": "2025-11-03",
-    "value": 43.36
+    "date": "2025-09-20",
+    "value": 45.18
    },
    {
-    "date": "2025-11-10",
-    "value": 42.49
+    "date": "2025-09-27",
+    "value": 44.99
    },
    {
-    "date": "2025-11-17",
-    "value": 42.27
+    "date": "2025-10-04",
+    "value": 44.67
    },
    {
-    "date": "2025-11-24",
-    "value": 42.38
+    "date": "2025-10-11",
+    "value": 44.74
    },
    {
-    "date": "2025-12-01",
-    "value": 42.26
+    "date": "2025-10-18",
+    "value": 45.08
    },
    {
-    "date": "2025-12-08",
-    "value": 43.07
+    "date": "2025-10-25",
+    "value": 44.32
    },
    {
-    "date": "2025-12-15",
-    "value": 43.4
+    "date": "2025-11-01",
+    "value": 43.64
    },
    {
-    "date": "2025-12-22",
-    "value": 43.15
+    "date": "2025-11-08",
+    "value": 42.6
    },
    {
-    "date": "2025-12-29",
-    "value": 43.14
+    "date": "2025-11-15",
+    "value": 42.25
    },
    {
-    "date": "2026-01-05",
-    "value": 42.59
+    "date": "2025-11-22",
+    "value": 42.47
    },
    {
-    "date": "2026-01-12",
-    "value": 42.72
+    "date": "2025-11-29",
+    "value": 42.44
    },
    {
-    "date": "2026-01-19",
-    "value": 42.71
+    "date": "2025-12-06",
+    "value": 43.1
    },
    {
-    "date": "2026-01-26",
-    "value": 42.76
+    "date": "2025-12-13",
+    "value": 43.33
    },
    {
-    "date": "2026-02-02",
-    "value": 42.15
+    "date": "2025-12-20",
+    "value": 43.29
    },
    {
-    "date": "2026-02-09",
-    "value": 41.84
+    "date": "2025-12-27",
+    "value": 43.31
    },
    {
-    "date": "2026-02-16",
-    "value": 42.1
+    "date": "2026-01-03",
+    "value": 42.65
    },
    {
-    "date": "2026-02-23",
-    "value": 42.52
+    "date": "2026-01-10",
+    "value": 42.9
    },
    {
-    "date": "2026-03-02",
-    "value": 42.99
+    "date": "2026-01-17",
+    "value": 42.84
    },
    {
-    "date": "2026-03-09",
-    "value": 42.27
+    "date": "2026-01-24",
+    "value": 42.86
    },
    {
-    "date": "2026-03-16",
-    "value": 41.59
+    "date": "2026-01-31",
+    "value": 42.61
    },
    {
-    "date": "2026-03-23",
-    "value": 41.2
+    "date": "2026-02-07",
+    "value": 41.8
    },
    {
-    "date": "2026-03-30",
-    "value": 40.73
+    "date": "2026-02-14",
+    "value": 41.94
    },
    {
-    "date": "2026-04-06",
-    "value": 41.03
+    "date": "2026-02-21",
+    "value": 42.57
    },
    {
-    "date": "2026-04-13",
-    "value": 40.71
+    "date": "2026-02-28",
+    "value": 42.92
    },
    {
-    "date": "2026-04-20",
-    "value": 40.53
+    "date": "2026-03-07",
+    "value": 42.46
    },
    {
-    "date": "2026-04-27",
-    "value": 40.52
+    "date": "2026-03-14",
+    "value": 41.72
    },
    {
-    "date": "2026-05-04",
-    "value": 39.9
+    "date": "2026-03-21",
+    "value": 41.27
    },
    {
-    "date": "2026-05-11",
-    "value": 39.86
+    "date": "2026-03-28",
+    "value": 40.74
    },
    {
-    "date": "2026-05-18",
-    "value": 39.29
+    "date": "2026-04-04",
+    "value": 40.75
    },
    {
-    "date": "2026-05-25",
-    "value": 39.64
+    "date": "2026-04-11",
+    "value": 40.9
    },
    {
-    "date": "2026-06-01",
-    "value": 39.52
+    "date": "2026-04-18",
+    "value": 40.54
    },
    {
-    "date": "2026-06-08",
-    "value": 39.46
+    "date": "2026-04-25",
+    "value": 40.56
    },
    {
-    "date": "2026-06-15",
-    "value": 39.74
-   },
-   {
-    "date": "2026-06-22",
-    "value": 40.15
-   },
-   {
-    "date": "2026-06-29",
-    "value": 40.15
-   },
-   {
-    "date": "2026-07-06",
-    "value": 40.32
-   },
-   {
-    "date": "2026-07-13",
-    "value": 40.4
-   },
-   {
-    "date": "2026-07-20",
-    "value": 40.31
-   },
-   {
-    "date": "2026-07-27",
+    "date": "2026-05-02",
     "value": 40.07
    },
    {
-    "date": "2026-08-03",
-    "value": 40.02
+    "date": "2026-05-09",
+    "value": 40.06
    },
    {
-    "date": "2026-08-10",
-    "value": 39.48
+    "date": "2026-05-16",
+    "value": 39.76
    },
    {
-    "date": "2026-08-17",
+    "date": "2026-05-23",
+    "value": 39.7
+   },
+   {
+    "date": "2026-05-30",
+    "value": 39.75
+   },
+   {
+    "date": "2026-06-06",
+    "value": 39.56
+   },
+   {
+    "date": "2026-06-13",
     "value": 39.64
    },
    {
-    "date": "2026-08-24",
-    "value": 39.52
+    "date": "2026-06-20",
+    "value": 40.02
    },
    {
-    "date": "2026-08-31",
-    "value": 39.53
+    "date": "2026-06-27",
+    "value": 40.35
    },
    {
-    "date": "2026-09-07",
-    "value": 39.27
+    "date": "2026-07-04",
+    "value": 40.19
    },
    {
-    "date": "2026-09-14",
-    "value": 39.49
+    "date": "2026-07-11",
+    "value": 40.49
    },
    {
-    "date": "2026-09-21",
-    "value": 38.79
+    "date": "2026-07-18",
+    "value": 40.4
    },
    {
-    "date": "2026-09-28",
-    "value": 38.58
+    "date": "2026-07-25",
+    "value": 40.21
    },
    {
-    "date": "2026-10-05",
-    "value": 38.37
+    "date": "2026-08-01",
+    "value": 40.08
    },
    {
-    "date": "2026-10-12",
+    "date": "2026-08-08",
+    "value": 39.62
+   },
+   {
+    "date": "2026-08-15",
+    "value": 39.75
+   },
+   {
+    "date": "2026-08-22",
+    "value": 39.76
+   },
+   {
+    "date": "2026-08-29",
+    "value": 39.59
+   },
+   {
+    "date": "2026-09-05",
+    "value": 39.44
+   },
+   {
+    "date": "2026-09-12",
+    "value": 39.81
+   },
+   {
+    "date": "2026-09-19",
+    "value": 38.82
+   },
+   {
+    "date": "2026-09-26",
     "value": 38.73
    },
    {
-    "date": "2026-10-19",
+    "date": "2026-10-03",
+    "value": 38.68
+   },
+   {
+    "date": "2026-10-10",
+    "value": 38.63
+   },
+   {
+    "date": "2026-10-17",
+    "value": 38.6
+   },
+   {
+    "date": "2026-10-24",
+    "value": 38.6
+   },
+   {
+    "date": "2026-10-31",
     "value": 38.72
    },
    {
-    "date": "2026-10-26",
-    "value": 38.39
+    "date": "2026-11-07",
+    "value": 38.43
    },
    {
-    "date": "2026-11-02",
+    "date": "2026-11-14",
+    "value": 37.65
+   },
+   {
+    "date": "2026-11-21",
     "value": 38.77
    },
    {
-    "date": "2026-11-09",
-    "value": 38.26
+    "date": "2026-11-28",
+    "value": 38.81
    },
    {
-    "date": "2026-11-16",
-    "value": 37.61
+    "date": "2026-12-05",
+    "value": 38.75
    },
    {
-    "date": "2026-11-23",
-    "value": 37.54
-   },
-   {
-    "date": "2026-11-30",
-    "value": 37.79
-   },
-   {
-    "date": "2026-12-07",
-    "value": 38.55
+    "date": "2026-12-12",
+    "value": 38.6
    }
   ],
   "umich_sentiment": [
@@ -85491,6 +85491,10 @@
    {
     "date": "2026-12-05",
     "value": 35.0
+   },
+   {
+    "date": "2026-12-12",
+    "value": 34.0
    }
   ],
   "yougov_rv_approval": [
@@ -85877,6 +85881,10 @@
    {
     "date": "2026-12-05",
     "value": 38.0
+   },
+   {
+    "date": "2026-12-12",
+    "value": 39.0
    }
   ],
   "mc_approval": [
@@ -86295,6 +86303,10 @@
    {
     "date": "2026-12-05",
     "value": 41.0
+   },
+   {
+    "date": "2026-12-12",
+    "value": 41.0
    }
   ]
  },
@@ -86335,10 +86347,6 @@
   ],
   "yougov_approval": [
    {
-    "date": "2026-08-15",
-    "value": 35.0
-   },
-   {
     "date": "2026-08-22",
     "value": 36.0
    },
@@ -86365,13 +86373,13 @@
    {
     "date": "2026-12-05",
     "value": 35.0
+   },
+   {
+    "date": "2026-12-12",
+    "value": 34.0
    }
   ],
   "mc_approval": [
-   {
-    "date": "2026-10-17",
-    "value": 41.53
-   },
    {
     "date": "2026-10-24",
     "value": 40.46
@@ -86398,6 +86406,10 @@
    },
    {
     "date": "2026-12-05",
+    "value": 41.0
+   },
+   {
+    "date": "2026-12-12",
     "value": 41.0
    }
   ],
@@ -86437,10 +86449,6 @@
   ],
   "yougov_immig_approval": [
    {
-    "date": "2026-05-10",
-    "value": 41.0
-   },
-   {
     "date": "2026-06-14",
     "value": 44.0
    },
@@ -86467,13 +86475,13 @@
    {
     "date": "2026-11-14",
     "value": 39.0
+   },
+   {
+    "date": "2026-12-12",
+    "value": 41.0
    }
   ],
   "yougov_rv_approval": [
-   {
-    "date": "2026-10-19",
-    "value": 40.0
-   },
    {
     "date": "2026-10-24",
     "value": 39.0
@@ -86501,13 +86509,13 @@
    {
     "date": "2026-12-05",
     "value": 38.0
+   },
+   {
+    "date": "2026-12-12",
+    "value": 39.0
    }
   ],
   "yougov_strong_approval": [
-   {
-    "date": "2026-08-15",
-    "value": 18.0
-   },
    {
     "date": "2026-08-22",
     "value": 17.0
@@ -86535,6 +86543,10 @@
    {
     "date": "2026-12-05",
     "value": 16.0
+   },
+   {
+    "date": "2026-12-12",
+    "value": 15.0
    }
   ],
   "yougov_rv_strong_approval": [
@@ -86573,10 +86585,6 @@
   ],
   "yougov_weak_approval": [
    {
-    "date": "2026-08-15",
-    "value": 17.0
-   },
-   {
     "date": "2026-08-22",
     "value": 19.0
    },
@@ -86603,13 +86611,13 @@
    {
     "date": "2026-12-05",
     "value": 18.0
+   },
+   {
+    "date": "2026-12-12",
+    "value": 20.0
    }
   ],
   "yougov_cost_approval": [
-   {
-    "date": "2026-03-21",
-    "value": 30.0
-   },
    {
     "date": "2026-04-04",
     "value": 29.0
@@ -86636,6 +86644,10 @@
    },
    {
     "date": "2026-11-14",
+    "value": 25.0
+   },
+   {
+    "date": "2026-12-12",
     "value": 25.0
    }
   ],
@@ -86675,10 +86687,6 @@
   ],
   "mc_econ_approval": [
    {
-    "date": "2026-10-17",
-    "value": 36.68
-   },
-   {
     "date": "2026-10-24",
     "value": 37.26
    },
@@ -86705,13 +86713,13 @@
    {
     "date": "2026-12-05",
     "value": 38.0
+   },
+   {
+    "date": "2026-12-12",
+    "value": 39.0
    }
   ],
   "mc_immig_approval": [
-   {
-    "date": "2026-10-17",
-    "value": 46.43
-   },
    {
     "date": "2026-10-24",
     "value": 47.16
@@ -86739,13 +86747,13 @@
    {
     "date": "2026-12-05",
     "value": 48.0
+   },
+   {
+    "date": "2026-12-12",
+    "value": 48.0
    }
   ],
   "mc_trade_approval": [
-   {
-    "date": "2026-10-17",
-    "value": 40.62
-   },
    {
     "date": "2026-10-24",
     "value": 40.17
@@ -86772,6 +86780,10 @@
    },
    {
     "date": "2026-12-05",
+    "value": 40.0
+   },
+   {
+    "date": "2026-12-12",
     "value": 40.0
    }
   ],
@@ -86845,14 +86857,6 @@
   ],
   "rasmussen_approval": [
    {
-    "date": "2026-11-25",
-    "value": 41.0
-   },
-   {
-    "date": "2026-11-27",
-    "value": 42.0
-   },
-   {
     "date": "2026-11-29",
     "value": 42.0
    },
@@ -86874,6 +86878,14 @@
    },
    {
     "date": "2026-12-07",
+    "value": 44.0
+   },
+   {
+    "date": "2026-12-09",
+    "value": 44.0
+   },
+   {
+    "date": "2026-12-11",
     "value": 44.0
    }
   ],
@@ -86913,10 +86925,6 @@
   ],
   "ipsos_approval": [
    {
-    "date": "2026-10-11",
-    "value": 33.0
-   },
-   {
     "date": "2026-10-17",
     "value": 31.0
    },
@@ -86943,6 +86951,10 @@
    {
     "date": "2026-12-06",
     "value": 33.0
+   },
+   {
+    "date": "2026-12-11",
+    "value": 32.0
    }
   ],
   "navigator_approval": [
@@ -91895,29 +91907,29 @@
   "sb_approval": {
    "source": "sb_approval",
    "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vS-FKWVTTFtJT6u56e0bqdfoMcXvDO1DUChsJ3jQAMB2lZk2SMqVfmg7dGjclTYkYWz-Pm5lfcLPjp4/pub?output=csv",
-   "fetched_at": "2026-12-15T14:02:03Z",
-   "sha256": "65aa48c9f647d9a83063bca58b5d912ee2249c4a4fe1d38d0aa9d58fba1864c5",
-   "bytes": 1845002,
-   "file": "sources/sb_approval/2026-12-15.csv",
+   "fetched_at": "2026-12-16T08:40:42Z",
+   "sha256": "1148191a21db4059dd12f357f53bba84956991f5c4f8050099bf71af1f00da55",
+   "bytes": 1853265,
+   "file": "sources/sb_approval/2026-12-16.csv",
    "note": "Silver Bulletin poll database, published as a Google Sheet"
   },
   "umich": {
    "source": "umich",
    "url": "http://www.sca.isr.umich.edu/files/tbmics.csv",
-   "fetched_at": "2026-12-15T14:02:04Z",
+   "fetched_at": "2026-12-16T08:40:43Z",
    "sha256": "30da25f0e3e450468f34cff367e176af5e1e61a9bd89afe2c41f9c3d97309f76",
    "bytes": 14442,
-   "file": "sources/umich/2026-12-15.json",
+   "file": "sources/umich/2026-12-16.json",
    "note": "Surveys of Consumers, University of Michigan (sca.isr.umich.edu): tbmics.csv for finals and tbcics.csv for the current preliminary, newest reading 2026-12-01; hash-covered canonical raw composite of http://www.sca.isr.umich.edu/files/tbmics.csv and http://www.sca.isr.umich.edu/files/tbcics.csv"
   },
   "aaii": {
    "source": "aaii",
    "url": "https://www.aaii.com/sentimentsurvey/sent_results",
-   "fetched_at": "2026-12-15T14:02:04Z",
+   "fetched_at": "2026-12-16T08:40:43Z",
    "sha256": "28e7e6e6b114886f927d8139bd8d0716dc2d995311de054f8baf7fc2fbb938fe",
    "bytes": 45991,
-   "file": "sources/aaii/2026-12-15.html",
-   "note": "AAII sentiment survey results page, a ~22-week rolling window parsed against the response's own date 2026-12-15; the full 1987-present .xls is OLE2 and unreadable without a dependency"
+   "file": "sources/aaii/2026-12-16.html",
+   "note": "AAII sentiment survey results page, a ~22-week rolling window parsed against the response's own date 2026-12-16; the full 1987-present .xls is OLE2 and unreadable without a dependency"
   },
   "repo": "https://github.com/Social-Atoms/social-sim-arena"
  },
@@ -97330,13 +97342,13 @@
    "budget_fetch_days": 3,
    "budget_change_days": 12,
    "url": "https://www.aaii.com/sentimentsurvey/sent_results",
-   "file": "sources/aaii/2026-12-15.html"
+   "file": "sources/aaii/2026-12-16.html"
   },
   {
    "source": "civiqs",
    "state": "failing",
-   "fetched_days": 15.6,
-   "changed_days": 20.6,
+   "fetched_days": 16.4,
+   "changed_days": 21.4,
    "budget_fetch_days": 2,
    "budget_change_days": 4,
    "url": null,
@@ -97345,176 +97357,176 @@
    "tracker_health": [
     {
      "key": "approve_president_trump_2025",
-     "fetched_days": 15.6,
-     "changed_days": 17.6,
+     "fetched_days": 16.4,
+     "changed_days": 18.4,
      "change_budget_days": 4,
      "newest_snapshot": "2026-11-30",
      "newest_reading": "2026-11-28"
     },
     {
      "key": "approve_president_trump_2025.age-18-34",
-     "fetched_days": 15.6,
-     "changed_days": 17.6,
+     "fetched_days": 16.4,
+     "changed_days": 18.4,
      "change_budget_days": 4,
      "newest_snapshot": "2026-11-30",
      "newest_reading": "2026-11-28"
     },
     {
      "key": "approve_president_trump_2025.age-35-49",
-     "fetched_days": 15.6,
-     "changed_days": 17.6,
+     "fetched_days": 16.4,
+     "changed_days": 18.4,
      "change_budget_days": 4,
      "newest_snapshot": "2026-11-30",
      "newest_reading": "2026-11-28"
     },
     {
      "key": "approve_president_trump_2025.age-50-64",
-     "fetched_days": 15.6,
-     "changed_days": 17.6,
+     "fetched_days": 16.4,
+     "changed_days": 18.4,
      "change_budget_days": 4,
      "newest_snapshot": "2026-11-30",
      "newest_reading": "2026-11-28"
     },
     {
      "key": "approve_president_trump_2025.age-65_",
-     "fetched_days": 15.6,
-     "changed_days": 17.6,
+     "fetched_days": 16.4,
+     "changed_days": 18.4,
      "change_budget_days": 4,
      "newest_snapshot": "2026-11-30",
      "newest_reading": "2026-11-28"
     },
     {
      "key": "approve_president_trump_2025.education-College_Graduate",
-     "fetched_days": 15.6,
-     "changed_days": 17.6,
+     "fetched_days": 16.4,
+     "changed_days": 18.4,
      "change_budget_days": 4,
      "newest_snapshot": "2026-11-30",
      "newest_reading": "2026-11-28"
     },
     {
      "key": "approve_president_trump_2025.education-Non-College_Graduate",
-     "fetched_days": 15.6,
-     "changed_days": 17.6,
+     "fetched_days": 16.4,
+     "changed_days": 18.4,
      "change_budget_days": 4,
      "newest_snapshot": "2026-11-30",
      "newest_reading": "2026-11-28"
     },
     {
      "key": "approve_president_trump_2025.education-Postgraduate",
-     "fetched_days": 15.6,
-     "changed_days": 17.6,
+     "fetched_days": 16.4,
+     "changed_days": 18.4,
      "change_budget_days": 4,
      "newest_snapshot": "2026-11-30",
      "newest_reading": "2026-11-28"
     },
     {
      "key": "approve_president_trump_2025.gender-Female",
-     "fetched_days": 15.6,
-     "changed_days": 17.6,
+     "fetched_days": 16.4,
+     "changed_days": 18.4,
      "change_budget_days": 4,
      "newest_snapshot": "2026-11-30",
      "newest_reading": "2026-11-28"
     },
     {
      "key": "approve_president_trump_2025.gender-Male",
-     "fetched_days": 15.6,
-     "changed_days": 17.6,
+     "fetched_days": 16.4,
+     "changed_days": 18.4,
      "change_budget_days": 4,
      "newest_snapshot": "2026-11-30",
      "newest_reading": "2026-11-28"
     },
     {
      "key": "approve_president_trump_2025.party-Democrat",
-     "fetched_days": 15.6,
-     "changed_days": 17.6,
+     "fetched_days": 16.4,
+     "changed_days": 18.4,
      "change_budget_days": 4,
      "newest_snapshot": "2026-11-30",
      "newest_reading": "2026-11-28"
     },
     {
      "key": "approve_president_trump_2025.party-Independent",
-     "fetched_days": 15.6,
-     "changed_days": 17.6,
+     "fetched_days": 16.4,
+     "changed_days": 18.4,
      "change_budget_days": 4,
      "newest_snapshot": "2026-11-30",
      "newest_reading": "2026-11-28"
     },
     {
      "key": "approve_president_trump_2025.party-Republican",
-     "fetched_days": 15.6,
-     "changed_days": 17.6,
+     "fetched_days": 16.4,
+     "changed_days": 18.4,
      "change_budget_days": 4,
      "newest_snapshot": "2026-11-30",
      "newest_reading": "2026-11-28"
     },
     {
      "key": "approve_president_trump_2025.race-Black_or_African-American",
-     "fetched_days": 15.6,
-     "changed_days": 17.6,
+     "fetched_days": 16.4,
+     "changed_days": 18.4,
      "change_budget_days": 4,
      "newest_snapshot": "2026-11-30",
      "newest_reading": "2026-11-28"
     },
     {
      "key": "approve_president_trump_2025.race-Hispanic_Latino",
-     "fetched_days": 15.6,
-     "changed_days": 17.6,
+     "fetched_days": 16.4,
+     "changed_days": 18.4,
      "change_budget_days": 4,
      "newest_snapshot": "2026-11-30",
      "newest_reading": "2026-11-28"
     },
     {
      "key": "approve_president_trump_2025.race-Other",
-     "fetched_days": 15.6,
-     "changed_days": 17.6,
+     "fetched_days": 16.4,
+     "changed_days": 18.4,
      "change_budget_days": 4,
      "newest_snapshot": "2026-11-30",
      "newest_reading": "2026-11-28"
     },
     {
      "key": "approve_president_trump_2025.race-White",
-     "fetched_days": 15.6,
-     "changed_days": 17.6,
+     "fetched_days": 16.4,
+     "changed_days": 18.4,
      "change_budget_days": 4,
      "newest_snapshot": "2026-11-30",
      "newest_reading": "2026-11-28"
     },
     {
      "key": "describe_feeling_us",
-     "fetched_days": 15.6,
-     "changed_days": 19.6,
+     "fetched_days": 16.4,
+     "changed_days": 20.4,
      "change_budget_days": 10,
      "newest_snapshot": "2026-11-30",
      "newest_reading": "2026-11-26"
     },
     {
      "key": "economy_family_retro",
-     "fetched_days": 15.6,
-     "changed_days": 20.6,
+     "fetched_days": 16.4,
+     "changed_days": 21.4,
      "change_budget_days": 4,
      "newest_snapshot": "2026-11-30",
      "newest_reading": "2026-11-25"
     },
     {
      "key": "economy_us_direction",
-     "fetched_days": 15.6,
-     "changed_days": 17.6,
+     "fetched_days": 16.4,
+     "changed_days": 18.4,
      "change_budget_days": 4,
      "newest_snapshot": "2026-11-30",
      "newest_reading": "2026-11-28"
     },
     {
      "key": "economy_us_now",
-     "fetched_days": 15.6,
-     "changed_days": 17.6,
+     "fetched_days": 16.4,
+     "changed_days": 18.4,
      "change_budget_days": 4,
      "newest_snapshot": "2026-11-30",
      "newest_reading": "2026-11-28"
     },
     {
      "key": "inflation_impact",
-     "fetched_days": 15.6,
-     "changed_days": 19.6,
+     "fetched_days": 16.4,
+     "changed_days": 20.4,
      "change_budget_days": 4,
      "newest_snapshot": "2026-11-30",
      "newest_reading": "2026-11-26"
@@ -97580,13 +97592,13 @@
    "budget_fetch_days": 2,
    "budget_change_days": 7,
    "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vS-FKWVTTFtJT6u56e0bqdfoMcXvDO1DUChsJ3jQAMB2lZk2SMqVfmg7dGjclTYkYWz-Pm5lfcLPjp4/pub?output=csv",
-   "file": "sources/sb_approval/2026-12-15.csv"
+   "file": "sources/sb_approval/2026-12-16.csv"
   },
   {
    "source": "sb_generic",
    "state": "failing",
-   "fetched_days": 21.6,
-   "changed_days": 41.6,
+   "fetched_days": 22.4,
+   "changed_days": 42.4,
    "budget_fetch_days": 2,
    "budget_change_days": 10,
    "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRsvXNCZ0ubJr8D_yNcU5q6C0_HBa35K7oDK03KpO7Ca43UwdXaIdvVLWoXEmHHph0EREz5430Hm5yZ/pub?output=csv",
@@ -97596,15 +97608,15 @@
    "source": "umich",
    "state": "ok",
    "fetched_days": -0.0,
-   "changed_days": 10.7,
+   "changed_days": 11.5,
    "budget_fetch_days": 3,
    "budget_change_days": 40,
    "url": "http://www.sca.isr.umich.edu/files/tbmics.csv",
-   "file": "sources/umich/2026-12-15.json"
+   "file": "sources/umich/2026-12-16.json"
   }
  ],
  "operator_status": {
-  "generated_at": "2026-12-15T14:02:02Z",
+  "generated_at": "2026-12-16T08:40:41Z",
   "source_states": [
    {
     "attempts": 1,
@@ -97617,7 +97629,7 @@
     "required_action": "none",
     "evidence": [
      "fetched_days=-0.0; changed_days=-0.0; fetch_budget=3; change_budget=12",
-     "sources/aaii/2026-12-15.html sha256=28e7e6e6b114886f927d8139bd8d0716dc2d995311de054f8baf7fc2fbb938fe"
+     "sources/aaii/2026-12-16.html sha256=28e7e6e6b114886f927d8139bd8d0716dc2d995311de054f8baf7fc2fbb938fe"
     ],
     "alert": false,
     "source": "aaii",
@@ -97626,7 +97638,7 @@
    {
     "attempts": 1,
     "last_error": "approve_president_trump_2025: HTTPError: 403 Client Error: Forbidden for url: https://civiqs.com/results/approve_president_trump_2025; approve_president_trump_2025.party-Republican: HTTPError: 403 Client Error: Forbidden for url: https://civiqs.com/results/approve_president_trump_2025?party=Republican; economy_us_now: HTTPError: 403 Client Error: Forbidden for url: https://civiqs.com/results/economy_us_now; economy_us_direction: HTTPError: 403 Client Error: Forbidden for url: https://civiqs.com/results/economy_us_direction; economy_family_retro: HTTPError: 403 Client Error: Forbidden for url: https://civiqs.com/results/economy_family_retro; inflation_impact: HTTPError: 403 Client Error: Forbidden for url: https://civiqs.com/results/inflation_impact; describe_feeling_us: HTTPError: 403 Client Error: Forbidden for url: https://civiqs.com/results/describe_feeling_us; approve_president_trump_2025.party-Democrat: HTTPError: 403 Client Error: Forbidden for url: https://civiqs.com/results/app",
-    "next_retry": "2026-12-15T20:02:02Z",
+    "next_retry": "2026-12-16T14:40:41Z",
     "next_lock": null,
     "next_deadline": null,
     "route": "ssa.series:civiqs",
@@ -97634,7 +97646,7 @@
     "required_action": "restore live access; the validated same-source archive may support forecasts but is not evidence of a new release",
     "evidence": [
      "civiqs/approve_president_trump_2025 (42 snapshots; newest 2026-11-30); civiqs/approve_president_trump_2025.age-18-34 (39 snapshots; newest 2026-11-30); civiqs/approve_president_trump_2025.age-35-49 (40 snapshots; newest 2026-11-30); civiqs/approve_president_trump_2025.age-50-64 (40 snapshots; newest 2026-11-30); civiqs/approve_president_trump_2025.age-65_ (40 snapshots; newest 2026-11-30); civiqs/approve_president_trump_2025.education-College_Graduate (41 snapshots; newest 2026-11-30); civiqs/approve_president_trump_2025.education-Non-College_Graduate (41 snapshots; newest 2026-11-30); civiqs/approve_president_trump_2025.education-Postgraduate (41 snapshots; newest 2026-11-30); civiqs/approve_president_trump_2025.gender-Female (41 snapshots; newest 2026-11-30); civiqs/approve_president_trump_2025.gender-Male (41 snapshots; newest 2026-11-30); civiqs/approve_president_trump_2025.party-Democrat (41 snapshots; newest 2026-11-30); civiqs/approve_president_trump_2025.party-Independent (40 snapshots; newest 2026-11-30); civiqs/approve_president_trump_2025.party-Republican (43 snapshots; newest 2026-11-30); civiqs/approve_president_trump_2025.race-Black_or_African-American (41 snapshots; newest 2026-11-30); civiqs/approve_president_trump_2025.race-Hispanic_Latino (41 snapshots; newest 2026-11-30); civiqs/approve_president_trump_2025.race-Other (41 snapshots; newest 2026-11-30); civiqs/approve_president_trump_2025.race-White (39 snapshots; newest 2026-11-30); civiqs/describe_feeling_us (41 snapshots; newest 2026-11-30); civiqs/economy_family_retro (42 snapshots; newest 2026-11-30); civiqs/economy_us_direction (42 snapshots; newest 2026-11-30); civiqs/economy_us_now (42 snapshots; newest 2026-11-30); civiqs/inflation_impact (42 snapshots; newest 2026-11-30)",
-     "fetched_days=15.6; changed_days=20.6; fetch_budget=2; change_budget=4; stale_keys=approve_president_trump_2025,approve_president_trump_2025.age-18-34,approve_president_trump_2025.age-35-49,approve_president_trump_2025.age-50-64,approve_president_trump_2025.age-65_,approve_president_trump_2025.education-College_Graduate,approve_president_trump_2025.education-Non-College_Graduate,approve_president_trump_2025.education-Postgraduate,approve_president_trump_2025.gender-Female,approve_president_trump_2025.gender-Male,approve_president_trump_2025.party-Democrat,approve_president_trump_2025.party-Independent,approve_president_trump_2025.party-Republican,approve_president_trump_2025.race-Black_or_African-American,approve_president_trump_2025.race-Hispanic_Latino,approve_president_trump_2025.race-Other,approve_president_trump_2025.race-White,describe_feeling_us,economy_family_retro,economy_us_direction,economy_us_now,inflation_impact; failing_keys=approve_president_trump_2025,approve_president_trump_2025.age-18-34,approve_president_trump_2025.age-35-49,approve_president_trump_2025.age-50-64,approve_president_trump_2025.age-65_,approve_president_trump_2025.education-College_Graduate,approve_president_trump_2025.education-Non-College_Graduate,approve_president_trump_2025.education-Postgraduate,approve_president_trump_2025.gender-Female,approve_president_trump_2025.gender-Male,approve_president_trump_2025.party-Democrat,approve_president_trump_2025.party-Independent,approve_president_trump_2025.party-Republican,approve_president_trump_2025.race-Black_or_African-American,approve_president_trump_2025.race-Hispanic_Latino,approve_president_trump_2025.race-Other,approve_president_trump_2025.race-White,describe_feeling_us,economy_family_retro,economy_us_direction,economy_us_now,inflation_impact",
+     "fetched_days=16.4; changed_days=21.4; fetch_budget=2; change_budget=4; stale_keys=approve_president_trump_2025,approve_president_trump_2025.age-18-34,approve_president_trump_2025.age-35-49,approve_president_trump_2025.age-50-64,approve_president_trump_2025.age-65_,approve_president_trump_2025.education-College_Graduate,approve_president_trump_2025.education-Non-College_Graduate,approve_president_trump_2025.education-Postgraduate,approve_president_trump_2025.gender-Female,approve_president_trump_2025.gender-Male,approve_president_trump_2025.party-Democrat,approve_president_trump_2025.party-Independent,approve_president_trump_2025.party-Republican,approve_president_trump_2025.race-Black_or_African-American,approve_president_trump_2025.race-Hispanic_Latino,approve_president_trump_2025.race-Other,approve_president_trump_2025.race-White,describe_feeling_us,economy_family_retro,economy_us_direction,economy_us_now,inflation_impact; failing_keys=approve_president_trump_2025,approve_president_trump_2025.age-18-34,approve_president_trump_2025.age-35-49,approve_president_trump_2025.age-50-64,approve_president_trump_2025.age-65_,approve_president_trump_2025.education-College_Graduate,approve_president_trump_2025.education-Non-College_Graduate,approve_president_trump_2025.education-Postgraduate,approve_president_trump_2025.gender-Female,approve_president_trump_2025.gender-Male,approve_president_trump_2025.party-Democrat,approve_president_trump_2025.party-Independent,approve_president_trump_2025.party-Republican,approve_president_trump_2025.race-Black_or_African-American,approve_president_trump_2025.race-Hispanic_Latino,approve_president_trump_2025.race-Other,approve_president_trump_2025.race-White,describe_feeling_us,economy_family_retro,economy_us_direction,economy_us_now,inflation_impact",
      "live attempt failed; same-source archive used"
     ],
     "alert": true,
@@ -97684,7 +97696,7 @@
     "required_action": "none",
     "evidence": [
      "fetched_days=-0.0; changed_days=0.0; fetch_budget=2; change_budget=7",
-     "sources/sb_approval/2026-12-15.csv sha256=65aa48c9f647d9a83063bca58b5d912ee2249c4a4fe1d38d0aa9d58fba1864c5"
+     "sources/sb_approval/2026-12-16.csv sha256=1148191a21db4059dd12f357f53bba84956991f5c4f8050099bf71af1f00da55"
     ],
     "alert": false,
     "source": "sb_approval",
@@ -97692,15 +97704,15 @@
    },
    {
     "attempts": 1,
-    "last_error": "live attempt failed (RuntimeError: sb_generic HTTP 200 but newest observation is 2026-11-02, 43 days old: frozen page exceeds the 21-day freshness limit; refusing to archive changing wrapper bytes as a new release); no valid same-source archive was usable (RuntimeError: sb_generic HTTP 200 but newest observation is 2026-11-02, 43 days old: frozen page exceeds the 21-day freshness limit; refusing to archive changing wrapper bytes as a new release)",
-    "next_retry": "2026-12-15T20:02:02Z",
+    "last_error": "live attempt failed (RuntimeError: sb_generic HTTP 200 but newest observation is 2026-11-02, 44 days old: frozen page exceeds the 21-day freshness limit; refusing to archive changing wrapper bytes as a new release); no valid same-source archive was usable (RuntimeError: sb_generic HTTP 200 but newest observation is 2026-11-02, 44 days old: frozen page exceeds the 21-day freshness limit; refusing to archive changing wrapper bytes as a new release)",
+    "next_retry": "2026-12-16T14:40:41Z",
     "next_lock": null,
     "next_deadline": null,
     "route": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRsvXNCZ0ubJr8D_yNcU5q6C0_HBa35K7oDK03KpO7Ca43UwdXaIdvVLWoXEmHHph0EREz5430Hm5yZ/pub?output=csv",
     "estimated_spend": 0.0,
     "required_action": "inspect upstream freshness; do not resolve a new round until the source moves",
     "evidence": [
-     "fetched_days=21.6; changed_days=41.6; fetch_budget=2; change_budget=10"
+     "fetched_days=22.4; changed_days=42.4; fetch_budget=2; change_budget=10"
     ],
     "alert": true,
     "source": "sb_generic",
@@ -97764,8 +97776,8 @@
     "estimated_spend": 0.0,
     "required_action": "none",
     "evidence": [
-     "fetched_days=-0.0; changed_days=10.7; fetch_budget=3; change_budget=40",
-     "sources/umich/2026-12-15.json sha256=30da25f0e3e450468f34cff367e176af5e1e61a9bd89afe2c41f9c3d97309f76"
+     "fetched_days=-0.0; changed_days=11.5; fetch_budget=3; change_budget=40",
+     "sources/umich/2026-12-16.json sha256=30da25f0e3e450468f34cff367e176af5e1e61a9bd89afe2c41f9c3d97309f76"
     ],
     "alert": false,
     "source": "umich",
@@ -97850,7 +97862,7 @@
     "kind": "source",
     "id": "sb_generic",
     "state": "stale",
-    "last_error": "live attempt failed (RuntimeError: sb_generic HTTP 200 but newest observation is 2026-11-02, 43 days old: frozen page exceeds the 21-day freshness limit; refusing to archive changing wrapper bytes as a new release); no valid same-source archive was usable (RuntimeError: sb_generic HTTP 200 but newest observation is 2026-11-02, 43 days old: frozen page exceeds the 21-day freshness limit; refusing to archive changing wrapper bytes as a new release)",
+    "last_error": "live attempt failed (RuntimeError: sb_generic HTTP 200 but newest observation is 2026-11-02, 44 days old: frozen page exceeds the 21-day freshness limit; refusing to archive changing wrapper bytes as a new release); no valid same-source archive was usable (RuntimeError: sb_generic HTTP 200 but newest observation is 2026-11-02, 44 days old: frozen page exceeds the 21-day freshness limit; refusing to archive changing wrapper bytes as a new release)",
     "required_action": "inspect upstream freshness; do not resolve a new round until the source moves"
    }
   ]
