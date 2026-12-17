@@ -1,18 +1,18 @@
 {
   "aaii": {
-    "bytes": 46125,
-    "changed_at": "2026-12-16T21:09:26Z",
-    "fetched_at": "2026-12-16T21:09:26Z",
-    "file": "sources/aaii/2026-12-16.html",
-    "note": "AAII sentiment survey results page, a ~22-week rolling window parsed against the response's own date 2026-12-16; the full 1987-present .xls is OLE2 and unreadable without a dependency",
-    "sha256": "573caf69550c1b05d4e8d3b5cc6645b433dba9cb5ea369c8cba6631a12f04a25",
+    "bytes": 46280,
+    "changed_at": "2026-12-17T05:59:50Z",
+    "fetched_at": "2026-12-17T05:59:50Z",
+    "file": "sources/aaii/2026-12-17.html",
+    "note": "AAII sentiment survey results page, a ~22-week rolling window parsed against the response's own date 2026-12-17; the full 1987-present .xls is OLE2 and unreadable without a dependency",
+    "sha256": "43375607a8fc023216a99b54b581cfb93c9d322ad166bfc2dd9af7350ba33c9e",
     "url": "https://www.aaii.com/sentimentsurvey/sent_results"
   },
   "sb_approval": {
     "bytes": 1853265,
     "changed_at": "2026-12-16T08:37:38Z",
-    "fetched_at": "2026-12-16T21:09:25Z",
-    "file": "sources/sb_approval/2026-12-16.csv",
+    "fetched_at": "2026-12-17T05:59:49Z",
+    "file": "sources/sb_approval/2026-12-17.csv",
     "note": "Silver Bulletin poll database, published as a Google Sheet",
     "sha256": "1148191a21db4059dd12f357f53bba84956991f5c4f8050099bf71af1f00da55",
     "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vS-FKWVTTFtJT6u56e0bqdfoMcXvDO1DUChsJ3jQAMB2lZk2SMqVfmg7dGjclTYkYWz-Pm5lfcLPjp4/pub?output=csv"
@@ -29,8 +29,8 @@
   "umich": {
     "bytes": 14442,
     "changed_at": "2026-12-04T20:54:23Z",
-    "fetched_at": "2026-12-16T21:09:26Z",
-    "file": "sources/umich/2026-12-16.json",
+    "fetched_at": "2026-12-17T05:59:50Z",
+    "file": "sources/umich/2026-12-17.json",
     "note": "Surveys of Consumers, University of Michigan (sca.isr.umich.edu): tbmics.csv for finals and tbcics.csv for the current preliminary, newest reading 2026-12-01; hash-covered canonical raw composite of http://www.sca.isr.umich.edu/files/tbmics.csv and http://www.sca.isr.umich.edu/files/tbcics.csv",
     "sha256": "30da25f0e3e450468f34cff367e176af5e1e61a9bd89afe2c41f9c3d97309f76",
     "url": "http://www.sca.isr.umich.edu/files/tbmics.csv"
