@@ -1,20 +1,20 @@
 {
   "aaii": {
-    "bytes": 46280,
-    "changed_at": "2026-12-18T05:31:35Z",
-    "fetched_at": "2026-12-18T05:31:35Z",
+    "bytes": 46413,
+    "changed_at": "2026-12-18T12:54:06Z",
+    "fetched_at": "2026-12-18T12:54:06Z",
     "file": "sources/aaii/2026-12-18.html",
     "note": "AAII sentiment survey results page, a ~22-week rolling window parsed against the response's own date 2026-12-18; the full 1987-present .xls is OLE2 and unreadable without a dependency",
-    "sha256": "43375607a8fc023216a99b54b581cfb93c9d322ad166bfc2dd9af7350ba33c9e",
+    "sha256": "c7ac666e8231a16ab000b294d80cdf56e8ce0a4813bdd3ff719ea7464b0e3cb9",
     "url": "https://www.aaii.com/sentimentsurvey/sent_results"
   },
   "sb_approval": {
     "bytes": 1861177,
-    "changed_at": "2026-12-18T05:29:00Z",
-    "fetched_at": "2026-12-18T05:31:34Z",
+    "changed_at": "2026-12-18T12:52:02Z",
+    "fetched_at": "2026-12-18T12:54:05Z",
     "file": "sources/sb_approval/2026-12-18.csv",
     "note": "Silver Bulletin poll database, published as a Google Sheet",
-    "sha256": "4a786311df8a3bbdefe8dd6b3c2dfde8cb5ead2c36f2057b528135784952e713",
+    "sha256": "5312a40998e03fb26af321776dc012e54b94d8d9fcf8f763a781d3f6433cc687",
     "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vS-FKWVTTFtJT6u56e0bqdfoMcXvDO1DUChsJ3jQAMB2lZk2SMqVfmg7dGjclTYkYWz-Pm5lfcLPjp4/pub?output=csv"
   },
   "sb_generic": {
@@ -29,7 +29,7 @@
   "umich": {
     "bytes": 14442,
     "changed_at": "2026-12-04T20:54:23Z",
-    "fetched_at": "2026-12-18T05:31:35Z",
+    "fetched_at": "2026-12-18T12:54:06Z",
     "file": "sources/umich/2026-12-18.json",
     "note": "Surveys of Consumers, University of Michigan (sca.isr.umich.edu): tbmics.csv for finals and tbcics.csv for the current preliminary, newest reading 2026-12-01; hash-covered canonical raw composite of http://www.sca.isr.umich.edu/files/tbmics.csv and http://www.sca.isr.umich.edu/files/tbcics.csv",
     "sha256": "30da25f0e3e450468f34cff367e176af5e1e61a9bd89afe2c41f9c3d97309f76",
