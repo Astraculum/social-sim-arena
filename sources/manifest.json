@@ -10,11 +10,11 @@
   },
   "sb_approval": {
     "bytes": 1867676,
-    "changed_at": "2026-12-18T22:02:27Z",
-    "fetched_at": "2026-12-18T22:04:53Z",
-    "file": "sources/sb_approval/2026-12-18.csv",
+    "changed_at": "2026-12-19T05:18:01Z",
+    "fetched_at": "2026-12-19T05:20:42Z",
+    "file": "sources/sb_approval/2026-12-19.csv",
     "note": "Silver Bulletin poll database, published as a Google Sheet",
-    "sha256": "c2ed6abe32d897ec90482ecc16326dccea6f5cbf08ae7320758c417d86a22d76",
+    "sha256": "99797dd1e4068ce48884d1434fbebea4e425c260cbd95cb50774b2c4c0c1bce4",
     "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vS-FKWVTTFtJT6u56e0bqdfoMcXvDO1DUChsJ3jQAMB2lZk2SMqVfmg7dGjclTYkYWz-Pm5lfcLPjp4/pub?output=csv"
   },
   "sb_generic": {
@@ -29,8 +29,8 @@
   "umich": {
     "bytes": 14460,
     "changed_at": "2026-12-18T22:02:29Z",
-    "fetched_at": "2026-12-18T22:04:54Z",
-    "file": "sources/umich/2026-12-18.json",
+    "fetched_at": "2026-12-19T05:20:43Z",
+    "file": "sources/umich/2026-12-19.json",
     "note": "Surveys of Consumers, University of Michigan (sca.isr.umich.edu): tbmics.csv for finals and tbcics.csv for the current preliminary, newest reading 2026-12-01; hash-covered canonical raw composite of http://www.sca.isr.umich.edu/files/tbmics.csv and http://www.sca.isr.umich.edu/files/tbcics.csv",
     "sha256": "fdae27be9b820614f6381b8c3aa535f8a8f30e70908946d1f8dd04a1e4e4cbf2",
     "url": "http://www.sca.isr.umich.edu/files/tbmics.csv"
