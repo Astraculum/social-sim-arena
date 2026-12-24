@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T14:00:07Z",
+ "generated_at": "2026-12-24T23:01:02Z",
  "season": 0,
  "trackers": {
   "trump_approval_avg": {
@@ -91919,8 +91919,8 @@
   "sb_approval": {
    "source": "sb_approval",
    "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vS-FKWVTTFtJT6u56e0bqdfoMcXvDO1DUChsJ3jQAMB2lZk2SMqVfmg7dGjclTYkYWz-Pm5lfcLPjp4/pub?output=csv",
-   "fetched_at": "2026-12-24T14:00:08Z",
-   "sha256": "d48e8ddbd4d010ff013e45d7da635adf4c07e709211f4cf74b183c7bd9674648",
+   "fetched_at": "2026-12-24T23:01:02Z",
+   "sha256": "c785f8bb49171a4dc9aa73e568ff7247505de5ffd2bf9fd42091a9439af2c0a5",
    "bytes": 1871826,
    "file": "sources/sb_approval/2026-12-24.csv",
    "note": "Silver Bulletin poll database, published as a Google Sheet"
@@ -91928,7 +91928,7 @@
   "umich": {
    "source": "umich",
    "url": "http://www.sca.isr.umich.edu/files/tbmics.csv",
-   "fetched_at": "2026-12-24T14:00:09Z",
+   "fetched_at": "2026-12-24T23:01:03Z",
    "sha256": "fdae27be9b820614f6381b8c3aa535f8a8f30e70908946d1f8dd04a1e4e4cbf2",
    "bytes": 14460,
    "file": "sources/umich/2026-12-24.json",
@@ -91937,9 +91937,9 @@
   "aaii": {
    "source": "aaii",
    "url": "https://www.aaii.com/sentimentsurvey/sent_results",
-   "fetched_at": "2026-12-24T14:00:09Z",
-   "sha256": "24472ab187004ab172eceff24d40f6985a3c346f74e8b800fa363004a6d084cc",
-   "bytes": 46255,
+   "fetched_at": "2026-12-24T23:01:03Z",
+   "sha256": "c0cfec928e699b3623df14723a61ae0fc7e36107d8e7882bc1cfc63de8007cb8",
+   "bytes": 46388,
    "file": "sources/aaii/2026-12-24.html",
    "note": "AAII sentiment survey results page, a ~22-week rolling window parsed against the response's own date 2026-12-24; the full 1987-present .xls is OLE2 and unreadable without a dependency"
   },
@@ -97359,8 +97359,8 @@
   {
    "source": "civiqs",
    "state": "ok",
-   "fetched_days": 1.6,
-   "changed_days": 3.6,
+   "fetched_days": 2.0,
+   "changed_days": 4.0,
    "budget_fetch_days": 2,
    "budget_change_days": 4,
    "url": null,
@@ -97369,176 +97369,176 @@
    "tracker_health": [
     {
      "key": "approve_president_trump_2025",
-     "fetched_days": 1.6,
-     "changed_days": 2.6,
+     "fetched_days": 2.0,
+     "changed_days": 3.0,
      "change_budget_days": 4,
      "newest_snapshot": "2026-12-23",
      "newest_reading": "2026-12-22"
     },
     {
      "key": "approve_president_trump_2025.age-18-34",
-     "fetched_days": 1.6,
-     "changed_days": 2.6,
+     "fetched_days": 2.0,
+     "changed_days": 3.0,
      "change_budget_days": 4,
      "newest_snapshot": "2026-12-23",
      "newest_reading": "2026-12-22"
     },
     {
      "key": "approve_president_trump_2025.age-35-49",
-     "fetched_days": 1.6,
-     "changed_days": 2.6,
+     "fetched_days": 2.0,
+     "changed_days": 3.0,
      "change_budget_days": 4,
      "newest_snapshot": "2026-12-23",
      "newest_reading": "2026-12-22"
     },
     {
      "key": "approve_president_trump_2025.age-50-64",
-     "fetched_days": 1.6,
-     "changed_days": 2.6,
+     "fetched_days": 2.0,
+     "changed_days": 3.0,
      "change_budget_days": 4,
      "newest_snapshot": "2026-12-23",
      "newest_reading": "2026-12-22"
     },
     {
      "key": "approve_president_trump_2025.age-65_",
-     "fetched_days": 1.6,
-     "changed_days": 2.6,
+     "fetched_days": 2.0,
+     "changed_days": 3.0,
      "change_budget_days": 4,
      "newest_snapshot": "2026-12-23",
      "newest_reading": "2026-12-22"
     },
     {
      "key": "approve_president_trump_2025.education-College_Graduate",
-     "fetched_days": 1.6,
-     "changed_days": 2.6,
+     "fetched_days": 2.0,
+     "changed_days": 3.0,
      "change_budget_days": 4,
      "newest_snapshot": "2026-12-23",
      "newest_reading": "2026-12-22"
     },
     {
      "key": "approve_president_trump_2025.education-Non-College_Graduate",
-     "fetched_days": 1.6,
-     "changed_days": 2.6,
+     "fetched_days": 2.0,
+     "changed_days": 3.0,
      "change_budget_days": 4,
      "newest_snapshot": "2026-12-23",
      "newest_reading": "2026-12-22"
     },
     {
      "key": "approve_president_trump_2025.education-Postgraduate",
-     "fetched_days": 1.6,
-     "changed_days": 2.6,
+     "fetched_days": 2.0,
+     "changed_days": 3.0,
      "change_budget_days": 4,
      "newest_snapshot": "2026-12-23",
      "newest_reading": "2026-12-22"
     },
     {
      "key": "approve_president_trump_2025.gender-Female",
-     "fetched_days": 1.6,
-     "changed_days": 2.6,
+     "fetched_days": 2.0,
+     "changed_days": 3.0,
      "change_budget_days": 4,
      "newest_snapshot": "2026-12-23",
      "newest_reading": "2026-12-22"
     },
     {
      "key": "approve_president_trump_2025.gender-Male",
-     "fetched_days": 1.6,
-     "changed_days": 2.6,
+     "fetched_days": 2.0,
+     "changed_days": 3.0,
      "change_budget_days": 4,
      "newest_snapshot": "2026-12-23",
      "newest_reading": "2026-12-22"
     },
     {
      "key": "approve_president_trump_2025.party-Democrat",
-     "fetched_days": 1.6,
-     "changed_days": 2.6,
+     "fetched_days": 2.0,
+     "changed_days": 3.0,
      "change_budget_days": 4,
      "newest_snapshot": "2026-12-23",
      "newest_reading": "2026-12-22"
     },
     {
      "key": "approve_president_trump_2025.party-Independent",
-     "fetched_days": 1.6,
-     "changed_days": 2.6,
+     "fetched_days": 2.0,
+     "changed_days": 3.0,
      "change_budget_days": 4,
      "newest_snapshot": "2026-12-23",
      "newest_reading": "2026-12-22"
     },
     {
      "key": "approve_president_trump_2025.party-Republican",
-     "fetched_days": 1.6,
-     "changed_days": 2.6,
+     "fetched_days": 2.0,
+     "changed_days": 3.0,
      "change_budget_days": 4,
      "newest_snapshot": "2026-12-23",
      "newest_reading": "2026-12-22"
     },
     {
      "key": "approve_president_trump_2025.race-Black_or_African-American",
-     "fetched_days": 1.6,
-     "changed_days": 2.6,
+     "fetched_days": 2.0,
+     "changed_days": 3.0,
      "change_budget_days": 4,
      "newest_snapshot": "2026-12-23",
      "newest_reading": "2026-12-22"
     },
     {
      "key": "approve_president_trump_2025.race-Hispanic_Latino",
-     "fetched_days": 1.6,
-     "changed_days": 2.6,
+     "fetched_days": 2.0,
+     "changed_days": 3.0,
      "change_budget_days": 4,
      "newest_snapshot": "2026-12-23",
      "newest_reading": "2026-12-22"
     },
     {
      "key": "approve_president_trump_2025.race-Other",
-     "fetched_days": 1.6,
-     "changed_days": 2.6,
+     "fetched_days": 2.0,
+     "changed_days": 3.0,
      "change_budget_days": 4,
      "newest_snapshot": "2026-12-23",
      "newest_reading": "2026-12-22"
     },
     {
      "key": "approve_president_trump_2025.race-White",
-     "fetched_days": 1.6,
-     "changed_days": 2.6,
+     "fetched_days": 2.0,
+     "changed_days": 3.0,
      "change_budget_days": 4,
      "newest_snapshot": "2026-12-23",
      "newest_reading": "2026-12-22"
     },
     {
      "key": "describe_feeling_us",
-     "fetched_days": 1.6,
-     "changed_days": 2.6,
+     "fetched_days": 2.0,
+     "changed_days": 3.0,
      "change_budget_days": 10,
      "newest_snapshot": "2026-12-23",
      "newest_reading": "2026-12-22"
     },
     {
      "key": "economy_family_retro",
-     "fetched_days": 1.6,
-     "changed_days": 3.6,
+     "fetched_days": 2.0,
+     "changed_days": 4.0,
      "change_budget_days": 4,
      "newest_snapshot": "2026-12-23",
      "newest_reading": "2026-12-21"
     },
     {
      "key": "economy_us_direction",
-     "fetched_days": 1.6,
-     "changed_days": 2.6,
+     "fetched_days": 2.0,
+     "changed_days": 3.0,
      "change_budget_days": 4,
      "newest_snapshot": "2026-12-23",
      "newest_reading": "2026-12-22"
     },
     {
      "key": "economy_us_now",
-     "fetched_days": 1.6,
-     "changed_days": 3.6,
+     "fetched_days": 2.0,
+     "changed_days": 4.0,
      "change_budget_days": 4,
      "newest_snapshot": "2026-12-23",
      "newest_reading": "2026-12-21"
     },
     {
      "key": "inflation_impact",
-     "fetched_days": 1.6,
-     "changed_days": 3.6,
+     "fetched_days": 2.0,
+     "changed_days": 4.0,
      "change_budget_days": 4,
      "newest_snapshot": "2026-12-23",
      "newest_reading": "2026-12-21"
@@ -97553,7 +97553,7 @@
   {
    "source": "sb_approval",
    "state": "ok",
-   "fetched_days": -0.0,
+   "fetched_days": 0.0,
    "changed_days": 0.0,
    "budget_fetch_days": 2,
    "budget_change_days": 7,
@@ -97563,8 +97563,8 @@
   {
    "source": "sb_generic",
    "state": "failing",
-   "fetched_days": 30.6,
-   "changed_days": 50.6,
+   "fetched_days": 31.0,
+   "changed_days": 51.0,
    "budget_fetch_days": 2,
    "budget_change_days": 10,
    "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRsvXNCZ0ubJr8D_yNcU5q6C0_HBa35K7oDK03KpO7Ca43UwdXaIdvVLWoXEmHHph0EREz5430Hm5yZ/pub?output=csv",
@@ -97574,7 +97574,7 @@
    "source": "umich",
    "state": "ok",
    "fetched_days": -0.0,
-   "changed_days": 5.7,
+   "changed_days": 6.0,
    "budget_fetch_days": 3,
    "budget_change_days": 40,
    "url": "http://www.sca.isr.umich.edu/files/tbmics.csv",
@@ -97582,7 +97582,7 @@
   }
  ],
  "operator_status": {
-  "generated_at": "2026-12-24T14:00:07Z",
+  "generated_at": "2026-12-24T23:01:02Z",
   "source_states": [
    {
     "attempts": 1,
@@ -97595,7 +97595,7 @@
     "required_action": "none",
     "evidence": [
      "fetched_days=-0.0; changed_days=-0.0; fetch_budget=3; change_budget=12",
-     "sources/aaii/2026-12-24.html sha256=24472ab187004ab172eceff24d40f6985a3c346f74e8b800fa363004a6d084cc"
+     "sources/aaii/2026-12-24.html sha256=c0cfec928e699b3623df14723a61ae0fc7e36107d8e7882bc1cfc63de8007cb8"
     ],
     "alert": false,
     "source": "aaii",
@@ -97604,7 +97604,7 @@
    {
     "attempts": 1,
     "last_error": "approve_president_trump_2025: HTTPError: 403 Client Error: Forbidden for url: https://civiqs.com/results/approve_president_trump_2025; approve_president_trump_2025.party-Republican: HTTPError: 403 Client Error: Forbidden for url: https://civiqs.com/results/approve_president_trump_2025?party=Republican; economy_us_now: HTTPError: 403 Client Error: Forbidden for url: https://civiqs.com/results/economy_us_now; economy_us_direction: HTTPError: 403 Client Error: Forbidden for url: https://civiqs.com/results/economy_us_direction; economy_family_retro: HTTPError: 403 Client Error: Forbidden for url: https://civiqs.com/results/economy_family_retro; inflation_impact: HTTPError: 403 Client Error: Forbidden for url: https://civiqs.com/results/inflation_impact; describe_feeling_us: HTTPError: 403 Client Error: Forbidden for url: https://civiqs.com/results/describe_feeling_us; approve_president_trump_2025.party-Democrat: HTTPError: 403 Client Error: Forbidden for url: https://civiqs.com/results/app",
-    "next_retry": "2026-12-24T20:00:07Z",
+    "next_retry": "2026-12-25T05:01:02Z",
     "next_lock": null,
     "next_deadline": null,
     "route": "ssa.series:civiqs",
@@ -97612,7 +97612,7 @@
     "required_action": "restore live access; the validated same-source archive may support forecasts but is not evidence of a new release",
     "evidence": [
      "civiqs/approve_president_trump_2025 (46 snapshots; newest 2026-12-23); civiqs/approve_president_trump_2025.age-18-34 (43 snapshots; newest 2026-12-23); civiqs/approve_president_trump_2025.age-35-49 (44 snapshots; newest 2026-12-23); civiqs/approve_president_trump_2025.age-50-64 (44 snapshots; newest 2026-12-23); civiqs/approve_president_trump_2025.age-65_ (44 snapshots; newest 2026-12-23); civiqs/approve_president_trump_2025.education-College_Graduate (45 snapshots; newest 2026-12-23); civiqs/approve_president_trump_2025.education-Non-College_Graduate (45 snapshots; newest 2026-12-23); civiqs/approve_president_trump_2025.education-Postgraduate (45 snapshots; newest 2026-12-23); civiqs/approve_president_trump_2025.gender-Female (45 snapshots; newest 2026-12-23); civiqs/approve_president_trump_2025.gender-Male (45 snapshots; newest 2026-12-23); civiqs/approve_president_trump_2025.party-Democrat (45 snapshots; newest 2026-12-23); civiqs/approve_president_trump_2025.party-Independent (44 snapshots; newest 2026-12-23); civiqs/approve_president_trump_2025.party-Republican (47 snapshots; newest 2026-12-23); civiqs/approve_president_trump_2025.race-Black_or_African-American (45 snapshots; newest 2026-12-23); civiqs/approve_president_trump_2025.race-Hispanic_Latino (45 snapshots; newest 2026-12-23); civiqs/approve_president_trump_2025.race-Other (45 snapshots; newest 2026-12-23); civiqs/approve_president_trump_2025.race-White (43 snapshots; newest 2026-12-23); civiqs/describe_feeling_us (45 snapshots; newest 2026-12-23); civiqs/economy_family_retro (46 snapshots; newest 2026-12-23); civiqs/economy_us_direction (46 snapshots; newest 2026-12-23); civiqs/economy_us_now (46 snapshots; newest 2026-12-23); civiqs/inflation_impact (46 snapshots; newest 2026-12-23)",
-     "fetched_days=1.6; changed_days=3.6; fetch_budget=2; change_budget=4",
+     "fetched_days=2.0; changed_days=4.0; fetch_budget=2; change_budget=4",
      "live attempt failed; same-source archive used"
     ],
     "alert": true,
@@ -97661,8 +97661,8 @@
     "estimated_spend": 0.0,
     "required_action": "none",
     "evidence": [
-     "fetched_days=-0.0; changed_days=0.0; fetch_budget=2; change_budget=7",
-     "sources/sb_approval/2026-12-24.csv sha256=d48e8ddbd4d010ff013e45d7da635adf4c07e709211f4cf74b183c7bd9674648"
+     "fetched_days=0.0; changed_days=0.0; fetch_budget=2; change_budget=7",
+     "sources/sb_approval/2026-12-24.csv sha256=c785f8bb49171a4dc9aa73e568ff7247505de5ffd2bf9fd42091a9439af2c0a5"
     ],
     "alert": false,
     "source": "sb_approval",
@@ -97671,14 +97671,14 @@
    {
     "attempts": 1,
     "last_error": "live attempt failed (RuntimeError: sb_generic HTTP 200 but newest observation is 2026-11-02, 52 days old: frozen page exceeds the 21-day freshness limit; refusing to archive changing wrapper bytes as a new release); no valid same-source archive was usable (RuntimeError: sb_generic HTTP 200 but newest observation is 2026-11-02, 52 days old: frozen page exceeds the 21-day freshness limit; refusing to archive changing wrapper bytes as a new release)",
-    "next_retry": "2026-12-24T20:00:07Z",
+    "next_retry": "2026-12-25T05:01:02Z",
     "next_lock": null,
     "next_deadline": null,
     "route": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRsvXNCZ0ubJr8D_yNcU5q6C0_HBa35K7oDK03KpO7Ca43UwdXaIdvVLWoXEmHHph0EREz5430Hm5yZ/pub?output=csv",
     "estimated_spend": 0.0,
     "required_action": "inspect upstream freshness; do not resolve a new round until the source moves",
     "evidence": [
-     "fetched_days=30.6; changed_days=50.6; fetch_budget=2; change_budget=10"
+     "fetched_days=31.0; changed_days=51.0; fetch_budget=2; change_budget=10"
     ],
     "alert": true,
     "source": "sb_generic",
@@ -97742,7 +97742,7 @@
     "estimated_spend": 0.0,
     "required_action": "none",
     "evidence": [
-     "fetched_days=-0.0; changed_days=5.7; fetch_budget=3; change_budget=40",
+     "fetched_days=-0.0; changed_days=6.0; fetch_budget=3; change_budget=40",
      "sources/umich/2026-12-24.json sha256=fdae27be9b820614f6381b8c3aa535f8a8f30e70908946d1f8dd04a1e4e4cbf2"
     ],
     "alert": false,
