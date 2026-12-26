@@ -1,20 +1,20 @@
 {
   "aaii": {
-    "bytes": 46389,
-    "changed_at": "2026-12-25T23:01:13Z",
-    "fetched_at": "2026-12-25T23:01:13Z",
-    "file": "sources/aaii/2026-12-25.html",
-    "note": "AAII sentiment survey results page, a ~22-week rolling window parsed against the response's own date 2026-12-25; the full 1987-present .xls is OLE2 and unreadable without a dependency",
-    "sha256": "f1d4ee2be91915b8efcc1353ae35ae2a372d94893259fff9e5f5b7cf6a5b76f1",
+    "bytes": 46255,
+    "changed_at": "2026-12-26T06:01:30Z",
+    "fetched_at": "2026-12-26T06:01:30Z",
+    "file": "sources/aaii/2026-12-26.html",
+    "note": "AAII sentiment survey results page, a ~22-week rolling window parsed against the response's own date 2026-12-26; the full 1987-present .xls is OLE2 and unreadable without a dependency",
+    "sha256": "1d232119732c09dca6dc688ed9872b80cfa6e98345035baef2299094cde33d8a",
     "url": "https://www.aaii.com/sentimentsurvey/sent_results"
   },
   "sb_approval": {
     "bytes": 1871826,
-    "changed_at": "2026-12-25T22:59:08Z",
-    "fetched_at": "2026-12-25T23:01:11Z",
-    "file": "sources/sb_approval/2026-12-25.csv",
+    "changed_at": "2026-12-26T05:58:47Z",
+    "fetched_at": "2026-12-26T06:01:29Z",
+    "file": "sources/sb_approval/2026-12-26.csv",
     "note": "Silver Bulletin poll database, published as a Google Sheet",
-    "sha256": "8457462068b2c5dfc46ddb73481f4dd5acaf08ed478c1efb8fc3e44c34cbdcc9",
+    "sha256": "205e47e2716614b284ef6b8a8373adcf5efc739c77d520a82e6e14ad1e72de02",
     "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vS-FKWVTTFtJT6u56e0bqdfoMcXvDO1DUChsJ3jQAMB2lZk2SMqVfmg7dGjclTYkYWz-Pm5lfcLPjp4/pub?output=csv"
   },
   "sb_generic": {
@@ -29,8 +29,8 @@
   "umich": {
     "bytes": 14460,
     "changed_at": "2026-12-18T22:02:29Z",
-    "fetched_at": "2026-12-25T23:01:13Z",
-    "file": "sources/umich/2026-12-25.json",
+    "fetched_at": "2026-12-26T06:01:30Z",
+    "file": "sources/umich/2026-12-26.json",
     "note": "Surveys of Consumers, University of Michigan (sca.isr.umich.edu): tbmics.csv for finals and tbcics.csv for the current preliminary, newest reading 2026-12-01; hash-covered canonical raw composite of http://www.sca.isr.umich.edu/files/tbmics.csv and http://www.sca.isr.umich.edu/files/tbcics.csv",
     "sha256": "fdae27be9b820614f6381b8c3aa535f8a8f30e70908946d1f8dd04a1e4e4cbf2",
     "url": "http://www.sca.isr.umich.edu/files/tbmics.csv"
