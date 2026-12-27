@@ -1,20 +1,20 @@
 {
   "aaii": {
-    "bytes": 46389,
-    "changed_at": "2026-12-27T13:26:52Z",
-    "fetched_at": "2026-12-27T13:26:52Z",
+    "bytes": 46388,
+    "changed_at": "2026-12-27T22:21:52Z",
+    "fetched_at": "2026-12-27T22:21:52Z",
     "file": "sources/aaii/2026-12-27.html",
     "note": "AAII sentiment survey results page, a ~22-week rolling window parsed against the response's own date 2026-12-27; the full 1987-present .xls is OLE2 and unreadable without a dependency",
-    "sha256": "2730a60ef344fec115a03b6c0eeb9d2c8a09ff716804a699e4b9e7589eed335f",
+    "sha256": "e49b129cb4b7e4b7f07edb7a2b1d3579b971c7e0d5b9159e0c5562ebc908a99a",
     "url": "https://www.aaii.com/sentimentsurvey/sent_results"
   },
   "sb_approval": {
-    "bytes": 1871826,
-    "changed_at": "2026-12-27T13:25:19Z",
-    "fetched_at": "2026-12-27T13:26:51Z",
+    "bytes": 1873435,
+    "changed_at": "2026-12-27T22:20:09Z",
+    "fetched_at": "2026-12-27T22:21:50Z",
     "file": "sources/sb_approval/2026-12-27.csv",
     "note": "Silver Bulletin poll database, published as a Google Sheet",
-    "sha256": "a2dcec7582fd9e6c325ee0c8049131874e91a77fd0038ee76db62aa0527d6d89",
+    "sha256": "92d26aadc0c8b6fb422c4c56383e1f9b1b6bd1607bd4171125d9d2926127a322",
     "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vS-FKWVTTFtJT6u56e0bqdfoMcXvDO1DUChsJ3jQAMB2lZk2SMqVfmg7dGjclTYkYWz-Pm5lfcLPjp4/pub?output=csv"
   },
   "sb_generic": {
@@ -29,7 +29,7 @@
   "umich": {
     "bytes": 14460,
     "changed_at": "2026-12-18T22:02:29Z",
-    "fetched_at": "2026-12-27T13:26:52Z",
+    "fetched_at": "2026-12-27T22:21:51Z",
     "file": "sources/umich/2026-12-27.json",
     "note": "Surveys of Consumers, University of Michigan (sca.isr.umich.edu): tbmics.csv for finals and tbcics.csv for the current preliminary, newest reading 2026-12-01; hash-covered canonical raw composite of http://www.sca.isr.umich.edu/files/tbmics.csv and http://www.sca.isr.umich.edu/files/tbcics.csv",
     "sha256": "fdae27be9b820614f6381b8c3aa535f8a8f30e70908946d1f8dd04a1e4e4cbf2",
